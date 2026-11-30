@@ -1,0 +1,468 @@
+{
+  "passed": true,
+  "run_id": "0e268c76654d421e82000ccd87d454c1",
+  "geometry": {
+    "client": 390,
+    "scroll": 390,
+    "font": "\"Public Sans\", sans-serif",
+    "fonts": "loaded",
+    "children": [
+      {
+        "className": "attempt",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "attempt-title",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "attempt-summary",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "trace",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 584
+      },
+      {
+        "className": "attempt",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "attempt-title",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "attempt-summary",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 351
+      },
+      {
+        "className": "trace",
+        "left": 19.5,
+        "right": 370.5,
+        "width": 351,
+        "client": 351,
+        "scroll": 584
+      }
+    ]
+  },
+  "recovered_conflict_mobile_run": "899af1e578df43cb91772e15a32f5e23",
+  "mobile_tabs": {
+    "Associations": {
+      "client": 390,
+      "scroll": 390,
+      "font": "\"Public Sans\", sans-serif",
+      "fonts": "loaded",
+      "children": [
+        {
+          "className": "attempt",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "attempt-title",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "attempt-summary",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "trace",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 584
+        },
+        {
+          "className": "attempt",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "attempt-title",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "attempt-summary",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "trace",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 584
+        }
+      ]
+    },
+    "Reconciliation": {
+      "client": 390,
+      "scroll": 390,
+      "font": "\"Public Sans\", sans-serif",
+      "fonts": "loaded",
+      "children": [
+        {
+          "className": "image-caption",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        },
+        {
+          "className": "table-scroll",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 609
+        },
+        {
+          "className": "",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        }
+      ]
+    },
+    "Quarantine": {
+      "client": 390,
+      "scroll": 390,
+      "font": "\"Public Sans\", sans-serif",
+      "fonts": "loaded",
+      "children": [
+        {
+          "className": "quarantine-item",
+          "left": 19.5,
+          "right": 370.5,
+          "width": 351,
+          "client": 351,
+          "scroll": 351
+        }
+      ]
+    }
+  },
+  "console_errors_or_warnings": [],
+  "failed_requests": [],
+  "network": [
+    {
+      "url": "http://127.0.0.1:34207/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/style.css",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/app.js",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/chevron.svg",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/source",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/fonts/PublicSans.ttf",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/fonts/DMMono-Regular.ttf",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/1.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/3.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/1.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/4.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/2.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/6.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/7.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/5.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/8.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/9.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/215026a9a90e4275ab9c95c4cfe31428",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/10.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/11.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/12.png?thumbnail=1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/1.png?center=286&width=624",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/4.png?center=315&width=679",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/215026a9a90e4275ab9c95c4cfe31428",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/215026a9a90e4275ab9c95c4cfe31428",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/215026a9a90e4275ab9c95c4cfe31428",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 201
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1/review",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/0e268c76654d421e82000ccd87d454c1",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/899af1e578df43cb91772e15a32f5e23",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/899af1e578df43cb91772e15a32f5e23/resume",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/899af1e578df43cb91772e15a32f5e23",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/899af1e578df43cb91772e15a32f5e23",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/899af1e578df43cb91772e15a32f5e23",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/images/4.png?center=315&width=679",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:34207/api/runs/899af1e578df43cb91772e15a32f5e23",
+      "status": 200
+    }
+  ],
+  "scope": "Actual hosted Chromium/native DCMTK workflow. No local browser automation."
+}

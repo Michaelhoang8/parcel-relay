@@ -1,5 +1,15 @@
 # Hosted verification
 
+## Completed workflow
+
+[Run 46344284388](https://github.com/Michaelhoang8/parcel-relay/actions/runs/46344284388) at `8d48f0fe0e02f884fc09819a8f51aeff71348e43` passed Windows native, Linux native and Chromium jobs. [Run metadata](../evidence/ci/46344284388/run.json) records all three results and artifact digests. The [complete browser artifact](../evidence/ci/46344284388/chromium-workflow/) contains 88 original files, including six screenshots, the exact downloaded receipt, trace, network results and two byte-identical copies of the original video. [The manifest](../evidence/ci/46344284388/manifest.json) hashes those files.
+
+The browser created run `0e268c76654d421e82000ccd87d454c1`. Its [hosted independent oracle](../evidence/ci/46344284388/chromium-workflow/browser-artifacts/browser-oracle.json) checked 13 physical received files, twelve unique accepted and acknowledged UIDs, and actual SQLite rows. It then resumed a separate quarantined transfer and verified the three evidence tabs at 390 px, including locally scrollable PDU traces and table columns. [Workflow results](../evidence/ci/46344284388/chromium-workflow/browser-artifacts/result.json) report no console warnings/errors or failed requests. A [fresh local replay](../evidence/ci/46344284388/export-recheck.json) checks the source and all 44 exported events; it does not repeat physical-file or SQLite checks because that temporary browser workspace is not included in the artifact.
+
+The [original WebM](../evidence/ci/46344284388/chromium-workflow/browser-artifacts/recording.webm) and [MP4 compatibility copy](../evidence/ci/46344284388/browser-workflow.mp4) retain 300 frames at 1440 by 1000, with identical presentation times from 0 through 11.96 seconds. Both decode completely; [conversion metadata](../evidence/ci/46344284388/video-conversion.json) records commands and exact hashes. H.264 compression is lossy, with no cuts, overlays or speed changes. The thirteen local CUA JPEGs retain their separate capture chronology.
+
+Complete Windows/Linux native artifacts from the prior run below remain retained and independently rechecked. The corresponding new native jobs also passed, but their duplicate artifact payloads have not been copied into this repository.
+
 ## First hosted execution
 
 [Run 46343450913](https://github.com/Michaelhoang8/parcel-relay/actions/runs/46343450913) at `edb23d2ce8a8177a5184bd42afb34e28da95ef5c` passed both Windows and Ubuntu native jobs. Each built DCMTK, ran the tests, executed seven retained qualification snapshots and independently verified the received files. A fresh [local replay of those original hosted artifacts](../evidence/ci/46343450913/native-recheck.json) also passes. [Run metadata](../evidence/ci/46343450913/run.json) and [the original-file manifest](../evidence/ci/46343450913/manifest.json) preserve all three verified artifact ZIP contents.

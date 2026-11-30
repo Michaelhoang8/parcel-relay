@@ -42,6 +42,8 @@ The exact original ZIP, publisher SOP inventory, per-object MD5/SHA256 and geome
 
 ## Verification
 
+[Hosted run 46344284388](https://github.com/Michaelhoang8/parcel-relay/actions/runs/46344284388) passed the Windows, Linux and Chromium jobs. Watch the [actual browser recording](evidence/ci/46344284388/chromium-workflow/browser-artifacts/recording.webm) or [MP4 copy](evidence/ci/46344284388/browser-workflow.mp4): a new native transfer, incident review, receipt download and recovered-conflict mobile views. [CI provenance](docs/CI.md) retains the original artifacts, an earlier harness failure, and the distinction between hosted physical-file checks and local exported-data checks.
+
 ```powershell
 .runtime/venv/Scripts/python.exe -m unittest discover -s tests -v
 .runtime/venv/Scripts/python.exe scripts/qualify.py --workspace .runtime/my-fresh-qualification --output .runtime/my-evidence
