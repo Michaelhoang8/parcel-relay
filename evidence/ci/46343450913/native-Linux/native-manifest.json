@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "commit": "108acdae424d6999b2e398243938d8c563315ecf",
+  "archive_sha256": "f0d03f7e92f7e66136e9911e63881c9f3c6fc3bd11471c4c8b262a76801a3d76",
+  "upstream_listener_sha256": "9c854a99738b042d48d5ebfff8c8e50fcbf00c7e3f030ec9494b60c220a95694",
+  "loopback_listener_sha256": "f3a4e731b98736df9f27e2d177828871827c37b6d33bf79992c5a2ddebb44c38",
+  "binaries": {
+    "storescp": {
+      "sha256": "31b1844611d7f4fc543717e53e4aba7477a64df5aadb6b3232ad9c95f560c5a1",
+      "bytes": 3951904,
+      "version": "$dcmtk: storescp v3.7.1 2026-10-15 $\n\nstorescp: DICOM storage (C-STORE) SCP\n\nHost type: x86_64-Linux\nBuild options: cxx11 (stl) threads lfs builtin-dict dcmdictpath\n\nExternal libraries used: none\n"
+    },
+    "storescu": {
+      "sha256": "3fce0604df81968edd0bbd473bddfaf73fb70b0e59c2117db554f092e957582b",
+      "bytes": 3927680,
+      "version": "$dcmtk: storescu v3.7.1 2026-10-15 $\n\nstorescu: DICOM storage (C-STORE) SCU\n\nHost type: x86_64-Linux\nBuild options: cxx11 (stl) threads lfs builtin-dict dcmdictpath\n\nExternal libraries used: none\n"
+    },
+    "dcmdump": {
+      "sha256": "b4b09f657588b47c5e91b8f465b6b23cf945ac1edafbda66db1b7ba259de9649",
+      "bytes": 3168696,
+      "version": "$dcmtk: dcmdump v3.7.1 2026-10-15 $\n\ndcmdump: Dump DICOM file and data set\n\nHost type: x86_64-Linux\nBuild options: cxx11 (stl) threads lfs builtin-dict dcmdictpath\n\nExternal libraries used: none\n"
+    }
+  },
+  "limits": "Local DCMTK source build; only the two default listener addresses are patched. No TLS, compression, private dictionary or production deployment claim."
+}

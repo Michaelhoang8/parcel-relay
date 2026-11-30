@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "executed_at": "2026-11-30T02:56:38.138875+00:00",
+  "platform": "win32",
+  "python": "3.13.17",
+  "method": {
+    "sources": {
+      "relay/__init__.py": "6771ea3640cd0b4089961036cb02d934f55e766fea5cc8bbefacec818e68627c",
+      "relay/contract.py": "9e3e63dea2145b052af84739f3247f7bb7731f5f619691d5c35668768f4f1666",
+      "relay/guardian.py": "f387730dbee9328d9d949e92378d68bd96e239998e84154602043cc4a1f2afb6",
+      "relay/identity.py": "5122dc865c145c7d44bba8e4bb9abd619c454472841e31ef4700ec75df3b5f4f",
+      "relay/legacy.py": "feedc0f9ea26f41ca712fbf949ad548a7e573ea69e79c6f8c01da09852200e3a",
+      "relay/native.py": "df4f076c59b4a3fa793986a82d5f138cde3399d9d00b63050b5186557a4faa05",
+      "relay/proxy.py": "c7e92995d4726c9bc7995c97409e13d277f2be7c329d49db5522edb4571f9c5b",
+      "relay/server.py": "3d23141c42b979ee83df045c39fc2856a1dca578ade6258bfc1f6d381745de13",
+      "relay/service.py": "33cadc6197cf2afd110f34b9da24e3fdc321d69b2c94fddf108141eef7775d6a",
+      "relay/source.py": "bbb9cd46f70740a46004c2adc9b7e3d541b82ea04fe6fa6dce07bafaa6056360",
+      "relay/store.py": "9e691292742974257f437491357fa9daa73ce305678391c55b40da608fe22d03",
+      "relay/worker.py": "ec2f5ed01559f3de3e44389787eea36c12e5c845bf176041a7b64cbdfe3118dd",
+      "requirements.txt": "1cb830360bf201319374f6260948b2874047745731d9cb619e741a8f5811d1b8"
+    },
+    "native": {
+      "storescp": "3dfc198023153f64b9608a48cf06e4888de93f57019e88f68780944cf60d2049",
+      "storescu": "4726d964507401e7e42f94e5707ceb7e3c46e1635f40516421269329c95f735c",
+      "dcmdump": "7acd171aed873823ca42a58fff443a06e511a40d95e9ae10ec061969e2f0a3f6"
+    },
+    "runtime": {
+      "python": "3.13.17",
+      "pydicom": "3.0.1",
+      "numpy": "2.3.5",
+      "Pillow": "12.0.0"
+    },
+    "protocol": "DCMTK 3.7.1, loopback-only bind patch; Explicit VR Little Endian MR subset",
+    "id": "b94c71a974279fb014b525376ee3ee158ecca9c154b4ec2dc6be7bfb26dedb07"
+  },
+  "cases": [
+    {
+      "name": "clean",
+      "run_id": "57b917f8f4c94074b725b1baf436bc5d",
+      "state": "completed",
+      "attempts": 12,
+      "physical_receipts": 12,
+      "accepted": 12,
+      "acknowledged": 12,
+      "files": {
+        "clean.json": "7cb78989f00b94388eb242c63a58baf374a356145073eedd697ecce1bea5b67d",
+        "clean-received.zip": "135de27ae318781e02a859074474a7a274533983aaf52cc60ad9ea8207fbc2f9",
+        "clean-native-logs.zip": "69ddeccacb86331915ebdef3f765ce9b7feb918f5c291a4bd95bac1edb1dccfe"
+      }
+    },
+    {
+      "name": "lost-response",
+      "run_id": "58bf88f8ac8747f9871f0172b49a08eb",
+      "state": "completed",
+      "attempts": 13,
+      "physical_receipts": 13,
+      "accepted": 12,
+      "acknowledged": 12,
+      "files": {
+        "lost-response.json": "b5343c0fb684e9ba854b058674c8ccf0a91ba5c466ca3a03cb1fd6308aa3d0cf",
+        "lost-response-received.zip": "1190f843ec32160b65738fa3823b6a1ac1f5359e1ae43b1dbf97a2e9e07b8888",
+        "lost-response-native-logs.zip": "56c3536025e8268299d6d08c8ded8289809c5bb5ec25aaaeea2345e5fba8df1f"
+      }
+    },
+    {
+      "name": "receiver-offline",
+      "run_id": "8dad2277e69146f5917ae337afdc05f1",
+      "state": "completed",
+      "attempts": 13,
+      "physical_receipts": 12,
+      "accepted": 12,
+      "acknowledged": 12,
+      "files": {
+        "receiver-offline.json": "c5a0dbd6d1816eee6bbe7b149fc8f629c19f3ccd888e454cfe867d245e479770",
+        "receiver-offline-received.zip": "f4580145faab314593382972a07a8d1a39707e12deb4e9fc22c75aaa6175cdac",
+        "receiver-offline-native-logs.zip": "67dc5573e7acff88e4247ffa76cdd21c02ed353493d8c0961797220367c326c8"
+      }
+    },
+    {
+      "name": "conflicting-pixels",
+      "run_id": "018c7e6642994b7cb7ba8d6a7f4bb6d4",
+      "state": "needs_review",
+      "attempts": 12,
+      "physical_receipts": 12,
+      "accepted": 11,
+      "acknowledged": 11,
+      "files": {
+        "conflicting-pixels.json": "575022251ed9e0a2ada0be45cca757f661405fe02bc72416efcbbdf61cc44a79",
+        "conflicting-pixels-received.zip": "c992e1d85a6590a15a2608659cc588828572841b76aaf6115e53a33bb75adc2b",
+        "conflicting-pixels-native-logs.zip": "c7d925d942e570045f6977e8053754f838d5235600b07989f3a16a8f4b5d7dec"
+      }
+    },
+    {
+      "name": "conflict-resolved",
+      "run_id": "018c7e6642994b7cb7ba8d6a7f4bb6d4",
+      "state": "completed",
+      "attempts": 13,
+      "physical_receipts": 13,
+      "accepted": 12,
+      "acknowledged": 12,
+      "files": {
+        "conflict-resolved.json": "a61d82bf73e7e41fc43e37f48c2199095f35a2b42b501c29234052530ddbd5ac",
+        "conflict-resolved-received.zip": "6de8444aee7964a51eb558d4dd10aec77347ec6534e1ebee0daba8113892d49c",
+        "conflict-resolved-native-logs.zip": "4cabcb1e5cbc6f0947b8f0190b7d4da494b06c18ec8787ec2159eda383e76628"
+      }
+    },
+    {
+      "name": "cancelled",
+      "run_id": "c2342acdf776486ab02223ae0403f73e",
+      "state": "cancelled",
+      "attempts": 1,
+      "physical_receipts": 0,
+      "accepted": 0,
+      "acknowledged": 0,
+      "files": {
+        "cancelled.json": "59e5c0fdf03c25f8ef4613007c1208f8704595c2d8a6619eb58c37752e61b00b",
+        "cancelled-received.zip": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+        "cancelled-native-logs.zip": "bb48c78f397eb285eafcdc1e363b09213baf871af29a816becffdbce538b44d0"
+      }
+    }
+  ],
+  "process_kill": {
+    "gate": {
+      "run": "8ab78b07b85a4e548ea3ff8b4d7c548d",
+      "attempt": "dde924e629454ee7bd28c912d94a5572",
+      "worker_pid": 8104,
+      "received_files": 1,
+      "at": "2026-11-30T02:56:33.838326+00:00"
+    },
+    "killed_at": "2026-11-30T02:56:33.850749+00:00",
+    "owner_pid": 7044,
+    "worker_pid": 8104,
+    "native_receiver": {
+      "pid": 7860,
+      "guardian_pid": 3484,
+      "port": 64492
+    },
+    "receiver_port_closed": true,
+    "native_receiver_exited": true,
+    "prekill_database_receipts": 0,
+    "prekill_physical_files": 1,
+    "restart_state": "interrupted",
+    "final": {
+      "name": "process-kill-recovery",
+      "run_id": "8ab78b07b85a4e548ea3ff8b4d7c548d",
+      "state": "completed",
+      "attempts": 13,
+      "physical_receipts": 13,
+      "accepted": 12,
+      "acknowledged": 12,
+      "files": {
+        "process-kill-recovery.json": "ecdc8a308818cc28fedbfcba48b835167bb1bcd1d92879dc01a3568e48761875",
+        "process-kill-recovery-received.zip": "b2f40c65a690467f41433cfe85bc401f8ba7874599f512b81f3217ce9d1ca2eb",
+        "process-kill-recovery-native-logs.zip": "e3087c58f1be111a5c75dc2a104995396fce6e33ee29a8b55a16c98c4745ac4e"
+      }
+    },
+    "limits": "Controlled abrupt process termination after native C-STORE and before application reconciliation. This is not power-loss, filesystem fsync or clinical-system testing."
+  },
+  "pass": true
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "commit": "108acdae424d6999b2e398243938d8c563315ecf",
+  "archive_sha256": "f0d03f7e92f7e66136e9911e63881c9f3c6fc3bd11471c4c8b262a76801a3d76",
+  "upstream_listener_sha256": "9c854a99738b042d48d5ebfff8c8e50fcbf00c7e3f030ec9494b60c220a95694",
+  "loopback_listener_sha256": "f3a4e731b98736df9f27e2d177828871827c37b6d33bf79992c5a2ddebb44c38",
+  "binaries": {
+    "storescp": {
+      "sha256": "3dfc198023153f64b9608a48cf06e4888de93f57019e88f68780944cf60d2049",
+      "bytes": 2200064,
+      "version": "$dcmtk: storescp v3.7.1 2026-10-15 $\r\n\r\nstorescp: DICOM storage (C-STORE) SCP\r\n\r\nHost type: x64-Windows\r\nCode page: 437 (OEM) / 1252 (ANSI)\r\nBuild options: cxx11 (stl) threads lfs builtin-dict dcmdictpath\r\n\r\nExternal libraries used: none\r\n"
+    },
+    "storescu": {
+      "sha256": "4726d964507401e7e42f94e5707ceb7e3c46e1635f40516421269329c95f735c",
+      "bytes": 2123264,
+      "version": "$dcmtk: storescu v3.7.1 2026-10-15 $\r\n\r\nstorescu: DICOM storage (C-STORE) SCU\r\n\r\nHost type: x64-Windows\r\nCode page: 437 (OEM) / 1252 (ANSI)\r\nBuild options: cxx11 (stl) threads lfs builtin-dict dcmdictpath\r\n\r\nExternal libraries used: none\r\n"
+    },
+    "dcmdump": {
+      "sha256": "7acd171aed873823ca42a58fff443a06e511a40d95e9ae10ec061969e2f0a3f6",
+      "bytes": 1734144,
+      "version": "$dcmtk: dcmdump v3.7.1 2026-10-15 $\r\n\r\ndcmdump: Dump DICOM file and data set\r\n\r\nHost type: x64-Windows\r\nCode page: 437 (OEM) / 1252 (ANSI)\r\nBuild options: cxx11 (stl) threads lfs builtin-dict dcmdictpath\r\n\r\nExternal libraries used: none\r\n"
+    }
+  },
+  "limits": "Local DCMTK source build; only the two default listener addresses are patched. No TLS, compression, private dictionary or production deployment claim."
+}

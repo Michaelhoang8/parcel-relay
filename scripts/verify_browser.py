@@ -128,10 +128,14 @@ def main():
                 page.get_by_label("Transfer title", exact=True).fill(
                     "Hosted browser / native lost response"
                 )
-                page.get_by_label("Authored scenario", exact=True).select_option(
+                page.get_by_role(
+                    "combobox", name="Authored scenario", exact=True
+                ).select_option(
                     "lost-response"
                 )
-                page.get_by_label("Target spatial instance", exact=True).select_option(
+                page.get_by_role(
+                    "combobox", name="Target spatial instance", exact=True
+                ).select_option(
                     "4"
                 )
                 page.get_by_role(
@@ -148,7 +152,9 @@ def main():
                 )
                 selected = page.locator("#history").input_value()
                 page.get_by_role("button", name="Incident note", exact=True).click()
-                page.get_by_label("Classification", exact=True).select_option(
+                page.get_by_role(
+                    "combobox", name="Classification", exact=True
+                ).select_option(
                     "explained"
                 )
                 page.get_by_label("Finding and next action", exact=True).fill(

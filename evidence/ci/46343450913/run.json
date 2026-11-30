@@ -1,0 +1,404 @@
+{
+  "run_id": 46343450913,
+  "url": "https://github.com/Michaelhoang8/parcel-relay/actions/runs/46343450913",
+  "commit": "edb23d2ce8a8177a5184bd42afb34e28da95ef5c",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "id": 141600212441,
+      "name": "native (windows-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46343450913,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run ilammy/msvc-dev-cmd@v1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run python scripts/bootstrap.py --ninja ninja --jobs 2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Run python -m unittest discover -s tests -v",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Run python -m unittest discover -s tests -v",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Run node --check web/app.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Run node --check legacy/app.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Run python scripts/verify_qualification.py --folder evidence/qualification --report .runtime/retained-oracle.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Run python scripts/verify_browser_exports.py --report .runtime/retained-browser-oracle.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Run python scripts/qualify.py --workspace .runtime/ci-qualification --output .runtime/ci-evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Run python scripts/verify_qualification.py --folder .runtime/ci-evidence --report .runtime/ci-evidence/independent-oracle.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33
+        }
+      ]
+    },
+    {
+      "id": 141600212653,
+      "name": "native (ubuntu-24.04)",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 46343450913,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run ilammy/msvc-dev-cmd@v1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run python scripts/bootstrap.py --ninja ninja --jobs 2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Run python -m unittest discover -s tests -v",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Run python -m unittest discover -s tests -v",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Run node --check web/app.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Run node --check legacy/app.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Run python scripts/verify_qualification.py --folder evidence/qualification --report .runtime/retained-oracle.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Run python scripts/verify_browser_exports.py --report .runtime/retained-browser-oracle.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Run python scripts/qualify.py --workspace .runtime/ci-qualification --output .runtime/ci-evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Run python scripts/verify_qualification.py --folder .runtime/ci-evidence --report .runtime/ci-evidence/independent-oracle.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33
+        }
+      ]
+    },
+    {
+      "id": 141600212693,
+      "name": "browser",
+      "status": "completed",
+      "conclusion": "failure",
+      "run_id": 46343450913,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run python -m pip install -r requirements.txt playwright==1.58.0",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run python -m playwright install --with-deps chromium",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run python scripts/bootstrap.py --ninja ninja --jobs 2",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run python scripts/verify_browser.py",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 7
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15343646039,
+      "name": "chromium-workflow",
+      "size_in_bytes": 8750647,
+      "url": "https://api.github.com/repos/Michaelhoang8/parcel-relay/actions/artifacts/15343646039",
+      "archive_download_url": "https://api.github.com/repos/Michaelhoang8/parcel-relay/actions/artifacts/15343646039/zip",
+      "expired": false,
+      "created_at": "2026-11-30T02:54:41Z",
+      "expires_at": "2027-02-28T02:51:38Z",
+      "updated_at": "2026-11-30T02:54:41Z",
+      "digest": "sha256:b1207981e0bb80134fd94d866745b857df2d0a54841cb05d947a00686b428ba8",
+      "workflow_run": {
+        "id": 46343450913,
+        "repository_id": 1456499185,
+        "head_repository_id": 1456499185,
+        "head_branch": "main",
+        "head_sha": "edb23d2ce8a8177a5184bd42afb34e28da95ef5c"
+      }
+    },
+    {
+      "id": 15342908165,
+      "name": "native-Windows",
+      "size_in_bytes": 8769823,
+      "url": "https://api.github.com/repos/Michaelhoang8/parcel-relay/actions/artifacts/15342908165",
+      "archive_download_url": "https://api.github.com/repos/Michaelhoang8/parcel-relay/actions/artifacts/15342908165/zip",
+      "expired": false,
+      "created_at": "2026-11-30T02:56:44Z",
+      "expires_at": "2027-02-28T02:51:38Z",
+      "updated_at": "2026-11-30T02:56:44Z",
+      "digest": "sha256:ef4bbb17204d1dd37003c36df1327c9e26c77abb90ed974520c0e09d7a199521",
+      "workflow_run": {
+        "id": 46343450913,
+        "repository_id": 1456499185,
+        "head_repository_id": 1456499185,
+        "head_branch": "main",
+        "head_sha": "edb23d2ce8a8177a5184bd42afb34e28da95ef5c"
+      }
+    },
+    {
+      "id": 15342857818,
+      "name": "native-Linux",
+      "size_in_bytes": 8769153,
+      "url": "https://api.github.com/repos/Michaelhoang8/parcel-relay/actions/artifacts/15342857818",
+      "archive_download_url": "https://api.github.com/repos/Michaelhoang8/parcel-relay/actions/artifacts/15342857818/zip",
+      "expired": false,
+      "created_at": "2026-11-30T02:53:55Z",
+      "expires_at": "2027-02-28T02:51:38Z",
+      "updated_at": "2026-11-30T02:53:55Z",
+      "digest": "sha256:66c504ed506b53a15a8145a75208d5288db75e782e0a3bbda2cdc38b8dbe163b",
+      "workflow_run": {
+        "id": 46343450913,
+        "repository_id": 1456499185,
+        "head_repository_id": 1456499185,
+        "head_branch": "main",
+        "head_sha": "edb23d2ce8a8177a5184bd42afb34e28da95ef5c"
+      }
+    }
+  ],
+  "scope": "All original artifacts retained and ZIP SHA256 digests verified. Windows and Linux native builds/tests/qualification passed. The browser job successfully built DCMTK and seeded four native scenarios, then stopped at an exact label-text locator for the authored-scenario combobox before starting a new transfer. Its partial recording and failure screenshot are not evidence of a completed hosted browser workflow."
+}

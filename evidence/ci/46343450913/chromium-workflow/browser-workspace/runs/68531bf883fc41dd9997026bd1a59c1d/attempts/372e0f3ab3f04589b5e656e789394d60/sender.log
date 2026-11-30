@@ -1,0 +1,9 @@
+I: checking input files ...
+I: Requesting Association
+I: Association Accepted (Max Send PDV: 16372)
+I: Sending file: /home/runner/work/parcel-relay/parcel-relay/.runtime/browser-workspace/runs/68531bf883fc41dd9997026bd1a59c1d/outgoing/372e0f3ab3f04589b5e656e789394d60.dcm
+I: Sending Store Request (MsgID 1, MR)
+XMIT: ...............................
+E: Store Failed, file: /home/runner/work/parcel-relay/parcel-relay/.runtime/browser-workspace/runs/68531bf883fc41dd9997026bd1a59c1d/outgoing/372e0f3ab3f04589b5e656e789394d60.dcm:
+E: 0006:0317 Peer aborted Association (or never connected)
+I: Peer Aborted Association

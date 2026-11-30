@@ -1,0 +1,8 @@
+I: checking input files ...
+I: Requesting Association
+I: Association Accepted (Max Send PDV: 16372)
+I: Sending file: D:\a\parcel-relay\parcel-relay\.runtime\ci-qualification\scenarios\runs\8dad2277e69146f5917ae337afdc05f1\outgoing\dd5dbdd0430b4f169189e36cd4cf76d6.dcm
+I: Sending Store Request (MsgID 1, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Releasing Association

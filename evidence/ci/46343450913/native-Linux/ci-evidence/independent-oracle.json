@@ -1,0 +1,931 @@
+{
+  "passed": true,
+  "verifier_sources": {
+    "verify_qualification.py": "d8c65e9c4b90e91cbad1694f03406ce3014a26f2255bc5da612aa39ec667d4b8",
+    "verify_transfer.py": "09947444a6bf8eefa6f598546572ea0c0dd4595d8002b3cf8bb4bb4841aa0c71"
+  },
+  "method_id": "eda5394490b0fe79b1a1c53210d5b074b9e92462fc60f351c21717c05b5a5d7e",
+  "qualification_sha256": "ccfdc2af399a2cb54b65a6df7a66b4160430a8a734bd32e01318ec66ff9bb970",
+  "cases": [
+    {
+      "name": "clean",
+      "passed": true,
+      "run_id": "d56366b27664436aadd2915e3de6d229",
+      "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+      "source_instances": 12,
+      "source_bytes": 5952656,
+      "source_pixels": 2555904,
+      "physical_received_files_checked": 12,
+      "authored_one_bit_conflicts_checked": 0,
+      "accepted_unique_uids": 12,
+      "acknowledged_unique_uids": 12,
+      "receipt_classes": {
+        "accepted": 12
+      },
+      "attempts": 12,
+      "events": 40,
+      "independent_reconciliation": [
+        {
+          "ordinal": 1,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29796",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 2,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29797",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 3,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29798",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 4,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29799",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 5,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29800",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 6,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29801",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 7,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29802",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 8,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007216.29803",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 9,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007217.29804",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 10,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007217.29805",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 11,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007217.29806",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 12,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5649.1796007217.29807",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        }
+      ],
+      "sql_rows_checked": false,
+      "scope": "Stdlib Part 10/Explicit-VR-LE parser, complete publisher source, UID/pixel checks and independent event-to-delivery/reconciliation replay. Physical received-file verification is only claimed when --received is supplied.",
+      "limits": "Not a general DICOM or clinical validator. pydicom semantic_sha256 is explicitly not recomputed; arbitrary metadata-only quarantine is outside this closed UID/pixel fixture scope. No native transfer or GUI execution by this oracle."
+    },
+    {
+      "name": "lost-response",
+      "passed": true,
+      "run_id": "926d8a3eb12a48768b2aaa7f74beef88",
+      "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+      "source_instances": 12,
+      "source_bytes": 5952656,
+      "source_pixels": 2555904,
+      "physical_received_files_checked": 13,
+      "authored_one_bit_conflicts_checked": 0,
+      "accepted_unique_uids": 12,
+      "acknowledged_unique_uids": 12,
+      "receipt_classes": {
+        "accepted": 12,
+        "duplicate": 1
+      },
+      "attempts": 13,
+      "events": 43,
+      "independent_reconciliation": [
+        {
+          "ordinal": 1,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007218.626572",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 2,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007218.626573",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 3,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007218.626574",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 4,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007218.626575",
+          "attempts": 2,
+          "duplicates": 1,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 5,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007219.626577",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 6,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007219.626578",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 7,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007219.626579",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 8,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007219.626580",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 9,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007220.626581",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 10,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007220.626582",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 11,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007220.626583",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 12,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5717.1796007220.626584",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        }
+      ],
+      "sql_rows_checked": false,
+      "scope": "Stdlib Part 10/Explicit-VR-LE parser, complete publisher source, UID/pixel checks and independent event-to-delivery/reconciliation replay. Physical received-file verification is only claimed when --received is supplied.",
+      "limits": "Not a general DICOM or clinical validator. pydicom semantic_sha256 is explicitly not recomputed; arbitrary metadata-only quarantine is outside this closed UID/pixel fixture scope. No native transfer or GUI execution by this oracle."
+    },
+    {
+      "name": "receiver-offline",
+      "passed": true,
+      "run_id": "a4c853d4e05c4d0ba3b3ba5bb71eb98c",
+      "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+      "source_instances": 12,
+      "source_bytes": 5952656,
+      "source_pixels": 2555904,
+      "physical_received_files_checked": 12,
+      "authored_one_bit_conflicts_checked": 0,
+      "accepted_unique_uids": 12,
+      "acknowledged_unique_uids": 12,
+      "receipt_classes": {
+        "accepted": 12
+      },
+      "attempts": 13,
+      "events": 44,
+      "independent_reconciliation": [
+        {
+          "ordinal": 1,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5790.1796007221.483061",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 2,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5790.1796007221.483062",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 3,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5790.1796007221.483063",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 4,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007222.137052",
+          "attempts": 2,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 5,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007222.137053",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 6,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007222.137054",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 7,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007222.137055",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 8,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007222.137056",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 9,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007222.137057",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 10,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007223.137058",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 11,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007223.137059",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 12,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5812.1796007223.137060",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        }
+      ],
+      "sql_rows_checked": false,
+      "scope": "Stdlib Part 10/Explicit-VR-LE parser, complete publisher source, UID/pixel checks and independent event-to-delivery/reconciliation replay. Physical received-file verification is only claimed when --received is supplied.",
+      "limits": "Not a general DICOM or clinical validator. pydicom semantic_sha256 is explicitly not recomputed; arbitrary metadata-only quarantine is outside this closed UID/pixel fixture scope. No native transfer or GUI execution by this oracle."
+    },
+    {
+      "name": "conflicting-pixels",
+      "passed": true,
+      "run_id": "e172a84031144dfc82ea9e10578fb03a",
+      "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+      "source_instances": 12,
+      "source_bytes": 5952656,
+      "source_pixels": 2555904,
+      "physical_received_files_checked": 12,
+      "authored_one_bit_conflicts_checked": 1,
+      "accepted_unique_uids": 11,
+      "acknowledged_unique_uids": 11,
+      "receipt_classes": {
+        "accepted": 11,
+        "quarantined": 1
+      },
+      "attempts": 12,
+      "events": 40,
+      "independent_reconciliation": [
+        {
+          "ordinal": 1,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302027",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 2,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302028",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 3,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302029",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 4,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 1
+        },
+        {
+          "ordinal": 5,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302031",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 6,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302032",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 7,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302033",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 8,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302034",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 9,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302035",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 10,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302036",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 11,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302037",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 12,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302038",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        }
+      ],
+      "sql_rows_checked": false,
+      "scope": "Stdlib Part 10/Explicit-VR-LE parser, complete publisher source, UID/pixel checks and independent event-to-delivery/reconciliation replay. Physical received-file verification is only claimed when --received is supplied.",
+      "limits": "Not a general DICOM or clinical validator. pydicom semantic_sha256 is explicitly not recomputed; arbitrary metadata-only quarantine is outside this closed UID/pixel fixture scope. No native transfer or GUI execution by this oracle."
+    },
+    {
+      "name": "conflict-resolved",
+      "passed": true,
+      "run_id": "e172a84031144dfc82ea9e10578fb03a",
+      "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+      "source_instances": 12,
+      "source_bytes": 5952656,
+      "source_pixels": 2555904,
+      "physical_received_files_checked": 13,
+      "authored_one_bit_conflicts_checked": 1,
+      "accepted_unique_uids": 12,
+      "acknowledged_unique_uids": 12,
+      "receipt_classes": {
+        "accepted": 12,
+        "quarantined": 1
+      },
+      "attempts": 13,
+      "events": 48,
+      "independent_reconciliation": [
+        {
+          "ordinal": 1,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302027",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 2,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302028",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 3,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302029",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 4,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5935.1796007226.902144",
+          "attempts": 2,
+          "duplicates": 0,
+          "quarantined": 1
+        },
+        {
+          "ordinal": 5,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302031",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 6,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007224.302032",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 7,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302033",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 8,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302034",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 9,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302035",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 10,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302036",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 11,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302037",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 12,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5865.1796007225.302038",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        }
+      ],
+      "sql_rows_checked": false,
+      "scope": "Stdlib Part 10/Explicit-VR-LE parser, complete publisher source, UID/pixel checks and independent event-to-delivery/reconciliation replay. Physical received-file verification is only claimed when --received is supplied.",
+      "limits": "Not a general DICOM or clinical validator. pydicom semantic_sha256 is explicitly not recomputed; arbitrary metadata-only quarantine is outside this closed UID/pixel fixture scope. No native transfer or GUI execution by this oracle."
+    },
+    {
+      "name": "cancelled",
+      "passed": true,
+      "run_id": "530ab9a36abc46a2a674c7502a3130d2",
+      "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+      "source_instances": 12,
+      "source_bytes": 5952656,
+      "source_pixels": 2555904,
+      "physical_received_files_checked": 0,
+      "authored_one_bit_conflicts_checked": 0,
+      "accepted_unique_uids": 0,
+      "acknowledged_unique_uids": 0,
+      "receipt_classes": {},
+      "attempts": 1,
+      "events": 7,
+      "independent_reconciliation": [
+        {
+          "ordinal": 1,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 2,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 3,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 4,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 5,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 6,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 7,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 8,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 9,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 10,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 11,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 12,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+          "acknowledged": 0,
+          "accepted_file": null,
+          "attempts": 0,
+          "duplicates": 0,
+          "quarantined": 0
+        }
+      ],
+      "sql_rows_checked": false,
+      "scope": "Stdlib Part 10/Explicit-VR-LE parser, complete publisher source, UID/pixel checks and independent event-to-delivery/reconciliation replay. Physical received-file verification is only claimed when --received is supplied.",
+      "limits": "Not a general DICOM or clinical validator. pydicom semantic_sha256 is explicitly not recomputed; arbitrary metadata-only quarantine is outside this closed UID/pixel fixture scope. No native transfer or GUI execution by this oracle."
+    },
+    {
+      "name": "process-kill-recovery",
+      "passed": true,
+      "run_id": "d8b9f1da42b04191ba29ad737b78f096",
+      "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+      "source_instances": 12,
+      "source_bytes": 5952656,
+      "source_pixels": 2555904,
+      "physical_received_files_checked": 13,
+      "authored_one_bit_conflicts_checked": 0,
+      "accepted_unique_uids": 12,
+      "acknowledged_unique_uids": 12,
+      "receipt_classes": {
+        "accepted": 12,
+        "duplicate": 1
+      },
+      "attempts": 13,
+      "events": 46,
+      "independent_reconciliation": [
+        {
+          "ordinal": 1,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5968.1796007228.806737",
+          "attempts": 2,
+          "duplicates": 1,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 2,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007229.412306",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 3,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007229.412307",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 4,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007229.412308",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 5,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007229.412309",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 6,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007230.412310",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 7,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007230.412311",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 8,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007230.412312",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 9,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007230.412313",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 10,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007230.412314",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 11,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007230.412315",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        },
+        {
+          "ordinal": 12,
+          "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+          "acknowledged": 1,
+          "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.707713.5984.1796007231.412316",
+          "attempts": 1,
+          "duplicates": 0,
+          "quarantined": 0
+        }
+      ],
+      "sql_rows_checked": false,
+      "scope": "Stdlib Part 10/Explicit-VR-LE parser, complete publisher source, UID/pixel checks and independent event-to-delivery/reconciliation replay. Physical received-file verification is only claimed when --received is supplied.",
+      "limits": "Not a general DICOM or clinical validator. pydicom semantic_sha256 is explicitly not recomputed; arbitrary metadata-only quarantine is outside this closed UID/pixel fixture scope. No native transfer or GUI execution by this oracle."
+    }
+  ],
+  "scope": "Independent raw DICOM/source checks and event-derived projection replay against exact retained native exports and physical-file ZIPs. Native processes are not re-executed by this verifier."
+}
