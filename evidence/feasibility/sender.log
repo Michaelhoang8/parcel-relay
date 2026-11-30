@@ -1,0 +1,52 @@
+I: checking input files ...
+I: Requesting Association
+I: Association Accepted (Max Send PDV: 16372)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000001.dcm
+I: Sending Store Request (MsgID 1, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000005.dcm
+I: Sending Store Request (MsgID 2, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000003.dcm
+I: Sending Store Request (MsgID 3, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000006.dcm
+I: Sending Store Request (MsgID 4, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000004.dcm
+I: Sending Store Request (MsgID 5, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000012.dcm
+I: Sending Store Request (MsgID 6, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000010.dcm
+I: Sending Store Request (MsgID 7, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000007.dcm
+I: Sending Store Request (MsgID 8, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000009.dcm
+I: Sending Store Request (MsgID 9, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000002.dcm
+I: Sending Store Request (MsgID 10, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000011.dcm
+I: Sending Store Request (MsgID 11, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Sending file: C:\Projects\The Great Wall\outputs\standalone-apps\parcel-relay\.runtime\native-probe\source\00000008.dcm
+I: Sending Store Request (MsgID 12, MR)
+XMIT: ...............................
+I: Received Store Response (Success)
+I: Releasing Association

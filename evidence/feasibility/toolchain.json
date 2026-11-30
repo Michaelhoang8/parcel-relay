@@ -1,0 +1,22 @@
+{
+  "source_url": "https://api.github.com/repos/DCMTK/dcmtk/tarball/108acdae424d6999b2e398243938d8c563315ecf",
+  "source_commit": "108acdae424d6999b2e398243938d8c563315ecf",
+  "archive_sha256": "f0d03f7e92f7e66136e9911e63881c9f3c6fc3bd11471c4c8b262a76801a3d76",
+  "patch": {
+    "file": "dcmnet/libsrc/dul.cc",
+    "upstream_sha256": "9c854a99738b042d48d5ebfff8c8e50fcbf00c7e3f030ec9494b60c220a95694",
+    "patched_sha256": "f3a4e731b98736df9f27e2d177828871827c37b6d33bf79992c5a2ddebb44c38",
+    "scope": "Replace two listener address assignments with IPv4/IPv6 loopback; no DIMSE/PDU or storage changes."
+  },
+  "version": "3.7.1",
+  "configure_scope": "Static tools; built-in public DICOM dictionary; optional external codecs, TLS and compression libraries disabled. One compile job.",
+  "platform_override": "Windows UCRT: HAVE__SET_OUTPUT_FORMAT=OFF disables an obsolete pre-UCRT exponent-formatting call misdetected by CMake; no source change to that function.",
+  "official_binary_probe": "The official 3.7.1 Windows release was SHA-256 verified, but its DLL dependencies included unavailable VCRUNTIME140D.dll/ucrtbased.dll. No debug runtime was installed or copied; source build used instead.",
+  "binaries": {
+    "dcmdump.exe": "bcc8c9bcab529d9965c8b37ea188b5727e4c31a33c405c38fb976226517f96f2",
+    "storescp.exe": "5d2a9d7559782c9348a5eb98e7e7a6298c2c00382501fa10c7a813a3cc913829",
+    "storescu.exe": "4b262506e274f810e56b18adb3d4a9f0c6643f956d2611382af9e629bd7e6531"
+  },
+  "probe": "evidence/feasibility/native-transfer.json",
+  "limits": "Feasibility transfer with actual native tools; application queue/reconciliation was not yet implemented for this probe."
+}

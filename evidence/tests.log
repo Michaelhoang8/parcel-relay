@@ -1,0 +1,43 @@
+test_changed_csv_is_rejected (test_browser_evidence.BrowserEvidenceTests.test_changed_csv_is_rejected) ... ok
+test_exact_browser_downloads_and_received_bytes_replay (test_browser_evidence.BrowserEvidenceTests.test_exact_browser_downloads_and_received_bytes_replay) ... ok
+test_missing_received_member_is_rejected (test_browser_evidence.BrowserEvidenceTests.test_missing_received_member_is_rejected) ... ok
+test_relabelled_method_is_rejected (test_browser_evidence.BrowserEvidenceTests.test_relabelled_method_is_rejected) ... ok
+test_wrong_review_revision_is_rejected (test_browser_evidence.BrowserEvidenceTests.test_wrong_review_revision_is_rejected) ... ok
+test_complete_spatial_order_and_exact_raw_pixel_sample (test_contract_store.CatalogTests.test_complete_spatial_order_and_exact_raw_pixel_sample) ... ok
+test_manifest_bound_to_exact_first_read_and_no_later_source_reread (test_contract_store.CatalogTests.test_manifest_bound_to_exact_first_read_and_no_later_source_reread) ... ok
+test_same_uid_changed_pixel_and_malformed_objects_fail_closed (test_contract_store.CatalogTests.test_same_uid_changed_pixel_and_malformed_objects_fail_closed) ... ok
+test_closed_json_and_unicode_scalar_contract (test_contract_store.ContractTests.test_closed_json_and_unicode_scalar_contract) ... ok
+test_cancel_fences_new_attempts_and_terminal_publication (test_contract_store.StoreTests.test_cancel_fences_new_attempts_and_terminal_publication) ... ok
+test_concurrent_idempotency_and_changed_request_rejection (test_contract_store.StoreTests.test_concurrent_idempotency_and_changed_request_rejection) ... ok
+test_lost_ack_accepts_once_and_retransmission_retains_duplicate (test_contract_store.StoreTests.test_lost_ack_accepts_once_and_retransmission_retains_duplicate) ... ok
+test_native_success_for_conflicting_pixels_does_not_accept (test_contract_store.StoreTests.test_native_success_for_conflicting_pixels_does_not_accept) ... ok
+test_owner_recovery_unknown_attempt_and_stale_generation (test_contract_store.StoreTests.test_owner_recovery_unknown_attempt_and_stale_generation) ... ok
+test_projection_and_receipt_transaction_rollback (test_contract_store.StoreTests.test_projection_and_receipt_transaction_rollback) ... ok
+test_reconciled_file_is_immutable (test_contract_store.StoreTests.test_reconciled_file_is_immutable) ... ok
+test_resume_obeys_same_four_run_queue_budget (test_contract_store.StoreTests.test_resume_obeys_same_four_run_queue_budget) ... ok
+test_review_compare_and_swap_preserves_original (test_contract_store.StoreTests.test_review_compare_and_swap_preserves_original) ... ok
+test_absolute_body_deadline_even_when_bytes_keep_arriving (test_http_lifecycle.HttpTests.test_absolute_body_deadline_even_when_bytes_keep_arriving) ... ok
+test_actual_head_png_and_raw_pixel_contract (test_http_lifecycle.HttpTests.test_actual_head_png_and_raw_pixel_contract) ... ok
+test_actual_json_idempotency_origin_and_duplicate_field_rejection (test_http_lifecycle.HttpTests.test_actual_json_idempotency_origin_and_duplicate_field_rejection) ... ok
+test_idle_and_dripped_headers_release_actual_admission_slots (test_http_lifecycle.HttpTests.test_idle_and_dripped_headers_release_actual_admission_slots) ... ok
+test_actual_workspace_lock_rejects_second_owner_and_releases (test_http_lifecycle.OwnershipTests.test_actual_workspace_lock_rejects_second_owner_and_releases) ... ok
+test_receiver_metadata_failure_closes_created_guardian (test_http_lifecycle.OwnershipTests.test_receiver_metadata_failure_closes_created_guardian) ... ok
+test_run_directory_failure_is_terminal_and_loop_continues (test_http_lifecycle.OwnershipTests.test_run_directory_failure_is_terminal_and_loop_continues) ... ok
+test_authored_pixel_conflict_and_physical_tampering (test_oracle.OracleTests.test_authored_pixel_conflict_and_physical_tampering) ... ok
+test_completed_requires_all_twelve (test_oracle.OracleTests.test_completed_requires_all_twelve) ... ok
+test_defined_and_undefined_nested_sequences (test_oracle.OracleTests.test_defined_and_undefined_nested_sequences) ... ok
+test_duplicate_does_not_create_second_accepted_uid (test_oracle.OracleTests.test_duplicate_does_not_create_second_accepted_uid) ... ok
+test_full_source_and_physical_receipt (test_oracle.OracleTests.test_full_source_and_physical_receipt) ... ok
+test_interrupted_association_has_unknown_outcome (test_oracle.OracleTests.test_interrupted_association_has_unknown_outcome) ... ok
+test_invalid_vr_length_tag_and_pixel_contracts (test_oracle.OracleTests.test_invalid_vr_length_tag_and_pixel_contracts) ... ok
+test_lost_reply_is_not_acknowledged (test_oracle.OracleTests.test_lost_reply_is_not_acknowledged) ... ok
+test_projection_event_method_and_uid_mutations (test_oracle.OracleTests.test_projection_event_method_and_uid_mutations) ... ok
+test_read_only_sql_projection (test_oracle.OracleTests.test_read_only_sql_projection) ... ok
+test_sequence_depth_and_file_bounds (test_oracle.OracleTests.test_sequence_depth_and_file_bounds) ... ok
+test_sequence_truncation_and_wrong_delimiters_rejected (test_oracle.OracleTests.test_sequence_truncation_and_wrong_delimiters_rejected) ... ok
+test_strict_json_contract (test_oracle.OracleTests.test_strict_json_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 10.603s
+
+OK

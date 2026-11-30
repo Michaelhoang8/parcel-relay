@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-11-30T02:48:38.804355+00:00",
+  "reviewer": "Parent agent using actual local CUA; observations supplied directly to the implementation owner.",
+  "run_id": "db484bee39aa4e1abedbf1ab9b98cf62",
+  "workspace": ".runtime/demo-final",
+  "url": "http://127.0.0.1:8921",
+  "actions": [
+    "Created a new native same-UID pixel-conflict transfer targeting spatial instance 6.",
+    "Observed 11 accepted/acknowledged UIDs and one quarantined received file despite successful native storage; downloaded the actual initial JSON receipt.",
+    "Saved an explained incident note at revision 1. A second tab saved an earlier revision and received HTTP 409: Review changed in another session; reload before saving. Its draft remained visible.",
+    "Reloaded the saved note in the second tab, confirming the original note and revision 1; closed that tab.",
+    "Resumed the same transfer with the unchanged original object; observed 12 accepted/acknowledged UIDs, 13 physical receipts and retained quarantine.",
+    "Saved final resolved review at revision 2; downloaded the actual final JSON and reconciliation CSV.",
+    "Selected source instance 6 and inspected row 256, column 208: stored 599, bytes 57 02 little-endian. Changed display window to center 332 / width 715.",
+    "Inspected source attribution, association traces, reconciliation and quarantine; independently checked exact JSON/CSV/native receiver bytes and final read-only SQLite projection.",
+    "Found mobile intrinsic-grid overflow in the recovered conflict; preserved the before screenshot and exact earlier CSS. Reloaded the CSS-only correction and verified Associations, Reconciliation and Quarantine at document width 375 with scroll width 375."
+  ],
+  "mobile_geometry": {
+    "requested_viewport": [
+      390,
+      844
+    ],
+    "observed_document": [
+      375,
+      812
+    ],
+    "document_scroll_width": 375,
+    "association_child_width": 337.5,
+    "trace_client_width": 338,
+    "trace_scroll_width": 598,
+    "scope": "Measured by actual parent CUA after the CSS correction. Internal trace overflow is intentional and scrollable."
+  },
+  "console_scope": {
+    "main_tab_warnings_and_errors": [],
+    "stale_conflict_tab": "Expected 409 occurred; tab was closed before final console collection. No all-tabs zero-error claim."
+  },
+  "legacy": {
+    "event_id": "61062077112a48f58bbdc362eaa65757",
+    "shipment": 1,
+    "memo": "Local outbox review",
+    "items": {
+      "notebook": 3,
+      "pen": 5
+    },
+    "actions": [
+      "Lost-ACK attempt 1 applied once at receiver.",
+      "Normal attempt 2 was a duplicate and acknowledged; inventory remained notebook 3 / pen 5, with one receipt."
+    ],
+    "scope": "Actual UI operation of the preserved fictional two-SQLite-store exercise, separate from DICOM."
+  },
+  "artifacts": {
+    "evidence/browser-conflict.json": "ff50a359284330567833f3004d92122d409f04fced825ca562eeb29c7f54729f",
+    "evidence/browser-conflict-received.zip": "2610268ecf531dbb232c3d01a3881f659b5cca82ee912daa79cc08c99296d3d6",
+    "evidence/browser-recovered.json": "504b0ab109ce2b07a4e98d640dd15f32846ba5d66807b8e467f42ff1efd8bb50",
+    "evidence/browser-recovered-received.zip": "edc74ba9aab14d2e43565cab48318af7d0a0ecf9c39af0253b4e4db07390dfe6",
+    "evidence/browser-reconciliation.csv": "c09a8ab5dee1b0287fcd8bf32b4e0f14f7e1f59db35b34ad8909f4887659271d",
+    "evidence/browser-independent.json": "abc589479873272df5c08220eba0e81ed7ebd13c6872cc04f8b8579da47d45c9",
+    "evidence/browser-offline-verification.json": "6d398d02ef1e71831ef1b58a1aa5a0f40d90b6901c792ef4279c21b54c369c17",
+    "docs/screenshots/manifest.json": "adbff8fb9ac1b4f4900f9632d26f91bc271425f29d82ad9df9de761b6e3226f2",
+    "evidence/ui-revisions/pre-responsive/binding.json": "75de90d4f1fed274abb0cf7e76fe88b30c4ebb8f3ed7ed4092a90e8a3ea1ebe4",
+    "evidence/ui/mobile-before-containment.jpg": "5666ed2a907f7ddbb6a7993200f2555c9019273d6bda5842b3d1eed5e6a62765"
+  },
+  "limits": "Actual local browser and native transfer evidence, not hosted CI execution, live hospital integration or production network fault measurement. Physical receiver ZIPs were retained from exact receipt filenames; they are not browser-created ZIP downloads."
+}

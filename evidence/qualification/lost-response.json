@@ -1,0 +1,5035 @@
+{
+  "schema": 1,
+  "run": {
+    "id": "32b3c57f3947465eb894ae6447b496c7",
+    "request_key": "lost-response",
+    "specification": {
+      "scenario": "lost-response",
+      "target": 4,
+      "title": "Qualification / lost-response"
+    },
+    "source_id": "d5269b739e3e36cf0e4bfeaf092cc0f6764d27415136ff04acfe17045334ed11",
+    "method": {
+      "id": "7a2a97b722f87f9510d20322fbbc3b1a2d42b93992e4cce7415a31540ca42443",
+      "native": {
+        "dcmdump": "bcc8c9bcab529d9965c8b37ea188b5727e4c31a33c405c38fb976226517f96f2",
+        "storescp": "5d2a9d7559782c9348a5eb98e7e7a6298c2c00382501fa10c7a813a3cc913829",
+        "storescu": "4b262506e274f810e56b18adb3d4a9f0c6643f956d2611382af9e629bd7e6531"
+      },
+      "protocol": "DCMTK 3.7.1, loopback-only bind patch; Explicit VR Little Endian MR subset",
+      "runtime": {
+        "Pillow": "12.0.0",
+        "numpy": "2.3.5",
+        "pydicom": "3.0.1",
+        "python": "3.13.17"
+      },
+      "sources": {
+        "relay/__init__.py": "6771ea3640cd0b4089961036cb02d934f55e766fea5cc8bbefacec818e68627c",
+        "relay/contract.py": "9e3e63dea2145b052af84739f3247f7bb7731f5f619691d5c35668768f4f1666",
+        "relay/guardian.py": "f387730dbee9328d9d949e92378d68bd96e239998e84154602043cc4a1f2afb6",
+        "relay/identity.py": "5122dc865c145c7d44bba8e4bb9abd619c454472841e31ef4700ec75df3b5f4f",
+        "relay/legacy.py": "feedc0f9ea26f41ca712fbf949ad548a7e573ea69e79c6f8c01da09852200e3a",
+        "relay/native.py": "df4f076c59b4a3fa793986a82d5f138cde3399d9d00b63050b5186557a4faa05",
+        "relay/proxy.py": "c7e92995d4726c9bc7995c97409e13d277f2be7c329d49db5522edb4571f9c5b",
+        "relay/server.py": "3d23141c42b979ee83df045c39fc2856a1dca578ade6258bfc1f6d381745de13",
+        "relay/service.py": "33cadc6197cf2afd110f34b9da24e3fdc321d69b2c94fddf108141eef7775d6a",
+        "relay/source.py": "bbb9cd46f70740a46004c2adc9b7e3d541b82ea04fe6fa6dce07bafaa6056360",
+        "relay/store.py": "9e691292742974257f437491357fa9daa73ce305678391c55b40da608fe22d03",
+        "relay/worker.py": "ec2f5ed01559f3de3e44389787eea36c12e5c845bf176041a7b64cbdfe3118dd",
+        "requirements.txt": "1cb830360bf201319374f6260948b2874047745731d9cb619e741a8f5811d1b8"
+      }
+    },
+    "state": "completed",
+    "token": null,
+    "cancel_requested": 0,
+    "created": "2026-11-30T02:27:36.956647+00:00",
+    "updated": "2026-11-30T02:27:41.457040+00:00",
+    "revision": 0,
+    "classification": "investigating",
+    "note": ""
+  },
+  "deliveries": [
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+      "ordinal": 1,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005657.955"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+      "ordinal": 2,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.956"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+      "ordinal": 3,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.957"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+      "ordinal": 4,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.958"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+      "ordinal": 5,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.960"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+      "ordinal": 6,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.961"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+      "ordinal": 7,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.962"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+      "ordinal": 8,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.963"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+      "ordinal": 9,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.964"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+      "ordinal": 10,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.965"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+      "ordinal": 11,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.966"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+      "ordinal": 12,
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005661.967"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "6161243a2acc4f4694efad4f4584040c",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:37.830172+00:00",
+      "ended": "2026-11-30T02:27:38.011501+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 66.594,
+        "native_pid": 27268,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "6a0be59ca01a3f00d36de907ca5c0d66090fec95bfb5cf89781276a95b09ff2d",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 107.242,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 108.434,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.312,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.642,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.709,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.748,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.774,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.863,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.894,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.912,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.939,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.974,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 116.005,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 116.025,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 116.044,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.488,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.547,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.591,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.618,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.642,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.665,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.685,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.712,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.739,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.762,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.785,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.809,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.826,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.847,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.863,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.877,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.891,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.905,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4554,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.921,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 122.475,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 122.513,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.795,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 122.911,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "0e4eec6e0388450b82492afb0788703a",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:38.025131+00:00",
+      "ended": "2026-11-30T02:27:38.214721+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 69.041,
+        "native_pid": 33480,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "3cdce6944766038231b9d2ef53ada59cfedfa422a0afea487221a276b7f79458",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 113.201,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 114.58,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.299,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.502,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.539,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.565,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.592,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.708,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.743,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.793,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.818,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.839,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.859,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.909,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.953,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.995,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.016,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.038,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.076,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.158,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.183,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.224,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.245,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.272,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.298,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.317,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.334,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.352,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.372,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.393,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.414,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.434,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.46,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4554,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.481,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 122.878,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 122.902,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.103,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 123.206,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "8a09200f07a545d6a6564767e8ca669b",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:38.223332+00:00",
+      "ended": "2026-11-30T02:27:38.418017+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 71.76,
+        "native_pid": 39424,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "5d94143fccb38ea1107213096c9f856897f45869c510f068a572a541d8b364ec",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 117.7,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 119.689,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 127.597,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 127.844,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 127.883,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 127.915,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 127.938,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.037,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.07,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.091,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.107,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.131,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.166,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.184,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.196,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.358,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.372,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.383,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.487,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.507,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.528,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.547,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.563,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.585,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.603,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.618,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.631,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.639,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.649,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.658,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.671,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.792,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.816,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4554,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 128.836,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 129.507,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 129.529,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.805,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 129.929,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "71617b1e67ef4a698bc44adc9b9fa30d",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "unknown",
+      "fault": "lost-response",
+      "started": "2026-11-30T02:27:38.427310+00:00",
+      "ended": "2026-11-30T02:27:38.610769+00:00",
+      "result": {
+        "authored_fault": "lost-response",
+        "elapsed_ms": 48.584,
+        "native_pid": 32816,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": false,
+        "response_observed": true,
+        "returncode": 10,
+        "source_file_sha256": "8fd0905e9967bcecdb980bc239349c6928f2ce7c32f2a17c415225c3c1779f71",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 97.148,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 98.128,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 104.767,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.027,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.066,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.085,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.105,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.216,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.249,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.276,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.301,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.345,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.372,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.389,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.408,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.447,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.47,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.498,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.524,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.556,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.63,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.685,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.712,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.75,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.774,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.795,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.815,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.854,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.877,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.904,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.929,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.959,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 105.988,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4554,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 106.013,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 114.821,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 114.859,
+            "forwarded": false,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "585a9a840df345808e8fd22691a23de9",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+      "ordinal": 2,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:38.770766+00:00",
+      "ended": "2026-11-30T02:27:38.996627+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 50.807,
+        "native_pid": 32044,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "8fd0905e9967bcecdb980bc239349c6928f2ce7c32f2a17c415225c3c1779f71",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 119.787,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 121.14,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.119,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.355,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.389,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.414,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.451,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.553,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.581,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.611,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.637,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.655,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.687,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.72,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 129.747,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.003,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.024,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.047,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.13,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.158,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.183,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.207,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.313,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.34,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.376,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.401,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.423,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.449,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.47,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.488,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.506,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.523,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.546,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4554,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.564,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 131.119,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 131.16,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.434,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 131.561,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "cce42b70f8194e52a59543405b888243",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:39.008958+00:00",
+      "ended": "2026-11-30T02:27:39.260675+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 71.032,
+        "native_pid": 10956,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "cee2612073bcd0b58c760b44d54d1bcef203ca842f80ea1363eb409806b97224",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 134.474,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 135.538,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 142.856,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.156,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.201,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.227,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.268,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.431,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.466,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.488,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.595,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.61,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.623,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.637,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 143.649,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.035,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.08,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.13,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.201,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.23,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.26,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.308,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.34,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.361,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.389,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.41,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.433,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.452,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.472,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.491,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.51,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.528,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.546,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.568,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 144.996,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 145.021,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 145.28,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 145.383,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "fa41ba9fa4d04f9d88eb34b3de148f67",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:39.273014+00:00",
+      "ended": "2026-11-30T02:27:39.496490+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 47.304,
+        "native_pid": 21376,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "feb6c1657a6f048ff4ebdc3a535f117dc3b454fde8034d2267cd2ec9abea9023",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 115.559,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 117.06,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.467,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.638,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.677,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.7,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.72,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.784,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.809,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.83,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.849,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.869,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.889,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.909,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.928,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.956,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.97,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.984,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.005,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.199,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.223,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.243,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.254,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.267,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.284,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.298,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.328,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.353,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.37,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.388,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.404,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.425,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.442,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.46,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 125.864,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 125.888,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 126.111,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 126.185,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "bd0c00889c3d40569c70475ec0f93787",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:39.510234+00:00",
+      "ended": "2026-11-30T02:27:39.782461+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 47.024,
+        "native_pid": 29352,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "36f19f178a168cbe49e9b8eafa06a30d3e64110e7654703cc1d48b2642e240b4",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 126.354,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 127.952,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 135.211,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 135.428,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 135.49,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 135.896,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 135.941,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.028,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.062,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.096,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.196,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.235,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.26,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.284,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.316,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.343,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.369,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.424,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.451,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.465,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.481,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.496,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.509,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.523,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.545,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.564,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.581,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.598,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.616,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.638,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.657,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.677,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.695,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.711,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 136.965,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 136.986,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.166,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 137.223,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "92f2efe66bb2496898d6287d2dcce16d",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:39.800329+00:00",
+      "ended": "2026-11-30T02:27:40.042790+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 49.551,
+        "native_pid": 10912,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "b47267239c6a7c3781bca9366b6743fdd508b3473590bf42976b55452e7cab56",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 114.817,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 116.082,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 122.858,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.097,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.124,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.148,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.178,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.291,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.32,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.388,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.433,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.45,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.481,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.499,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 123.523,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.028,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.051,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.066,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.09,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.115,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.142,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.164,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.181,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.194,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.207,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.22,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.246,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.267,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.292,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.304,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.315,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.327,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.338,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 124.445,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 125.045,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 125.067,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 125.311,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 125.404,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "0eedc4c2286b4b9c9e29a69d41aa11ba",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:40.053687+00:00",
+      "ended": "2026-11-30T02:27:40.312753+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 69.681,
+        "native_pid": 40156,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "eadab19fee458377c0aa404c1a6e24e3516654429cc8a64a52dd34b5888bea0d",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 127.498,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 128.886,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.617,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.814,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.854,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.871,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.884,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 136.978,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.018,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.043,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.063,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.083,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.104,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.123,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.142,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.184,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.204,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.22,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.239,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.342,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.37,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.392,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.406,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.42,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.432,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.469,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.533,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.558,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.582,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.595,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.61,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.623,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.646,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 137.744,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 138.198,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 138.22,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 138.426,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 138.501,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "14e5da23efc645749fd048185e5595ba",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:40.324282+00:00",
+      "ended": "2026-11-30T02:27:40.606829+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 46.177,
+        "native_pid": 15348,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "22325057d4a334ee16ebdc127d6822db6bf2538066848c2c3b78fdd44a483bc0",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 144.253,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 149.688,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.352,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.458,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.593,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.636,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.673,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.698,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.728,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.872,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.908,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.922,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.961,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 157.992,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.076,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.238,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.264,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.296,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.317,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.338,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.357,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.388,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.423,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.447,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.471,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.49,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.525,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.554,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.577,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.754,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.776,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.795,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.814,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 158.841,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 159.005,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 159.024,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 159.254,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 159.365,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "e3bfaf7c315c43b4a5981b76e658a90d",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:40.632192+00:00",
+      "ended": "2026-11-30T02:27:40.971433+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 83.297,
+        "native_pid": 21652,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "fbe2e06373fb76cac0cf7e260459c97ee67c71a6509b7c04ce5a39015f558c20",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 168.034,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 169.643,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.189,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.418,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.455,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.477,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.499,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.627,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.658,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.678,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.697,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.73,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.751,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.772,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.791,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.841,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.857,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.881,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.9,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.934,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.955,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.975,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 178.997,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.03,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.053,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.075,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.175,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.197,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.215,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.238,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.264,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.281,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.309,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 179.332,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 180.024,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 180.049,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 180.296,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 180.392,
+            "pdu_type": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "b4b3b7883bd04f898b0a9989ac7b1b9a",
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+      "ordinal": 1,
+      "token": "a451a53b4b3746eeba8c89d929d4d0da",
+      "state": "acknowledged",
+      "fault": "none",
+      "started": "2026-11-30T02:27:40.986293+00:00",
+      "ended": "2026-11-30T02:27:41.297575+00:00",
+      "result": {
+        "authored_fault": "none",
+        "elapsed_ms": 52.377,
+        "native_pid": 7532,
+        "proxy_error": null,
+        "reason": "exited",
+        "response_forwarded": true,
+        "response_observed": true,
+        "returncode": 0,
+        "source_file_sha256": "6e0a0c93f362a1c28444fcb489f4757874f1dded2f1aef50c5c5dd8342769fbf",
+        "status": 0,
+        "trace": [
+          {
+            "bytes": 9615,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 121.098,
+            "pdu_type": 1
+          },
+          {
+            "bytes": 4129,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 122.527,
+            "pdu_type": 2
+          },
+          {
+            "bytes": 158,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.466,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.666,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.707,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.739,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.76,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.833,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.873,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.898,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.919,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.93,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.945,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.958,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 130.971,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.157,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.179,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.2,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.219,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.242,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.26,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.283,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.303,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.323,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.344,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.367,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.391,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.412,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.43,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.447,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.464,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.483,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 16384,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.5,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 4546,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 131.518,
+            "pdu_type": 4
+          },
+          {
+            "bytes": 158,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 132.081,
+            "pdu_type": 4
+          },
+          {
+            "elapsed_ms": 132.103,
+            "forwarded": true,
+            "kind": "C-STORE-RSP",
+            "message_id": 1,
+            "status": 0
+          },
+          {
+            "bytes": 10,
+            "direction": "sender-to-receiver",
+            "elapsed_ms": 132.327,
+            "pdu_type": 5
+          },
+          {
+            "bytes": 10,
+            "direction": "receiver-to-sender",
+            "elapsed_ms": 132.409,
+            "pdu_type": 6
+          }
+        ]
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005657.955",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496060,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 1,
+        "pixel_data_sha256": "e487c8249a904a8e8a8c1920f886105cfeb2fb7f2a1878f796d27cd876cc7a38",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "eda99a8968a74652c92a10381e13c96e7dfc291ef003dd788a4fff4206d26ee2",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "fefc4e0de402d1ca0f552e3c00a89c5be8f74cddb9d7494e9621920ae517c9b4",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:38.007228+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.956",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496060,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 2,
+        "pixel_data_sha256": "aaf94c23577658c8ee159aa52ebb4694302e64c7a20f87761d29192b04d92b97",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "ab6086a2d4f83ebb17545c6a7f4c319cb906a51c49b0198d9ab4fbb1da2414da",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "28e184656064cbac0a1421af907dac74f8025ead3b679c6008dc0da401e0d43e",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:38.211285+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.957",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496060,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 3,
+        "pixel_data_sha256": "ed972d44bd94b19709a5fb06173ecfd12f8a84ebdeb54e8e3a6f37465f78557f",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "72de84e6a2d6dae092bd4953c35a65ec52588368d45ec62ff8a5f59c690c87f6",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "91af5922e929300cc00cc01b8a30b3c4dc7412284e70ef17784cfd532ac824bf",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:38.413329+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.958",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496060,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 4,
+        "pixel_data_sha256": "2d7fab351f49be240ce9309f25a327d3f41905587b375f47f06e0cf62bfef698",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "a20db7839a094b17f48604bfba2b2f4268bfd86404c20efbad5b4536db1b9a55",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "4ccb9f1cc6cb6b97dc106cb0b20bf3c36a9f26ddccb13f954381c4d55f0611b7",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:38.605872+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.959",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+      "classification": "duplicate",
+      "detail": {
+        "bytes": 496060,
+        "classification": "duplicate",
+        "columns": 416,
+        "instance_number": 4,
+        "pixel_data_sha256": "2d7fab351f49be240ce9309f25a327d3f41905587b375f47f06e0cf62bfef698",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "a20db7839a094b17f48604bfba2b2f4268bfd86404c20efbad5b4536db1b9a55",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "4ccb9f1cc6cb6b97dc106cb0b20bf3c36a9f26ddccb13f954381c4d55f0611b7",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:38.991364+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.960",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 5,
+        "pixel_data_sha256": "ee91a523ac0c7a4514e407d356714876a93676a2c1c0225d7f2f236ed0475a11",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "461c276d2b09c0dd36c4e2566cf8a468744c925d78205096dc6d88f04be0103c",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "7d90c0e289f6c2f76a5525d7e38515ec13ef27e6229cad1fb5c655b06cda5e48",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:39.256111+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.961",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 6,
+        "pixel_data_sha256": "1dd8e8eee67b8c4127221ad8508881aea22e0b082798f3522863c315ca7053fc",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "50d4468431e0e4adb65ed58bd685c061f0cee5634965268e8390d2b3d743ccf3",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "7f878702d744c2fb32879c2871e065defb81a378048c63c1085d39b34f3c49fc",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:39.491977+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.962",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 7,
+        "pixel_data_sha256": "c701f4e53979b9bc393990143b9ffdea182244938a2a71a3a12eab6187c13fa2",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "a127f3c5444e005f7b4a2d38a00d41490be1365cb1220dbe9ad60ec2bf3afd59",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "9450315929b1d954332072b83cdda58a6999680eee6f9cc5981be0fd78f4ef65",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:39.776884+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.963",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 8,
+        "pixel_data_sha256": "852c6760aacbf735c66102a42c00bb3e5fe0a7fd4f4410b208886a366c02af5a",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "c71d965aec75a39c91dab89277f73fcf566ba8d331e2a5cbe6a25f9dfc83cb3c",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "bcbf4df5896c03e60fef537f2d047d7470f0491d3f0eda9107b8b9a2435e3b15",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:40.038678+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.964",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 9,
+        "pixel_data_sha256": "a0cff417b8998686d4fa8801561a1199b14b7f3bdffa45f4f91041d30c1fbbe8",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "6c2a63661fb50fd127dc968933a9d8082743af4c621a36cd476c5c21be8a18bc",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "8d4a2998ceeef65c73131930738e068c27a9f9c0ad705efd50bbc1ef1e3913af",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:40.308514+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.965",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 10,
+        "pixel_data_sha256": "bd7252b5dfdeffa22fc7d1e30a224f2f8bc8962289d141d729e78f3c9e0d10b5",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "d639dda530da9fe760b50966795ac03c3f1f2b6bcad86a2ddfc2e8f7c4e4faa4",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "b1e140031c049ef251077b2e9e4b70552146fce2a48b41017335ba7876365515",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:40.600929+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.966",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 11,
+        "pixel_data_sha256": "8d11d4e8db54c8adf784b890b09da40b054ac3f2d1821b7bf6a87182e8f6a31d",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "5090693947d6c47a5c776e6b3bdb0bd742b2fa4597e5bb86959455f3028e2dfd",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "bd1f93405f4d7fd5acfea1f63364202c20db83a62f6e5857f46b331bace41b2b",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:40.966526+00:00"
+    },
+    {
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005661.967",
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+      "classification": "accepted",
+      "detail": {
+        "bytes": 496052,
+        "classification": "accepted",
+        "columns": 416,
+        "instance_number": 12,
+        "pixel_data_sha256": "f661c408c7413951aadaf564618cbe1670bb1447fc83419e78eeceb5bef43a53",
+        "reason": null,
+        "rows": 512,
+        "semantic_sha256": "fe74ddfd0772843ccab9028b764f5aa9bd1390856a065980a80e90eb026ea2bb",
+        "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+        "sha256": "8e23684055d8a27f2558cf53df50bdb0d78cd480ab0300c2c7782e7f1f444c01",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+        "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007"
+      },
+      "observed": "2026-11-30T02:27:41.291976+00:00"
+    }
+  ],
+  "events": [
+    {
+      "sequence": 41,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:36.956808+00:00",
+      "kind": "queued",
+      "detail": {
+        "specification": {
+          "scenario": "lost-response",
+          "target": 4,
+          "title": "Qualification / lost-response"
+        }
+      }
+    },
+    {
+      "sequence": 42,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:37.029101+00:00",
+      "kind": "worker-claimed",
+      "detail": {
+        "token": "a451a53b4b3746eeba8c89d929d4d0da"
+      }
+    },
+    {
+      "sequence": 43,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:37.822239+00:00",
+      "kind": "receiver-started",
+      "detail": {
+        "address": "127.0.0.1",
+        "at": "2026-11-30T02:27:37.822191+00:00",
+        "guardian_pid": 3744,
+        "pid": 8520,
+        "port": 56901
+      }
+    },
+    {
+      "sequence": 44,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:37.830231+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "6161243a2acc4f4694efad4f4584040c",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796"
+      }
+    },
+    {
+      "sequence": 45,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.007289+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005657.955",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796"
+      }
+    },
+    {
+      "sequence": 46,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.011665+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "6161243a2acc4f4694efad4f4584040c",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 47,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.025192+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "0e4eec6e0388450b82492afb0788703a",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802"
+      }
+    },
+    {
+      "sequence": 48,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.211322+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.956",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802"
+      }
+    },
+    {
+      "sequence": 49,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.214826+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "0e4eec6e0388450b82492afb0788703a",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 50,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.223378+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "8a09200f07a545d6a6564767e8ca669b",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810"
+      }
+    },
+    {
+      "sequence": 51,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.413368+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.957",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810"
+      }
+    },
+    {
+      "sequence": 52,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.418195+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "8a09200f07a545d6a6564767e8ca669b",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 53,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.427347+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "71617b1e67ef4a698bc44adc9b9fa30d",
+        "fault": "lost-response",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811"
+      }
+    },
+    {
+      "sequence": 54,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.605964+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.958",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811"
+      }
+    },
+    {
+      "sequence": 55,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.610938+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "71617b1e67ef4a698bc44adc9b9fa30d",
+        "native_acknowledged": false,
+        "state": "unknown"
+      }
+    },
+    {
+      "sequence": 56,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.770832+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "585a9a840df345808e8fd22691a23de9",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811"
+      }
+    },
+    {
+      "sequence": 57,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.991403+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "duplicate",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.959",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811"
+      }
+    },
+    {
+      "sequence": 58,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:38.996752+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "585a9a840df345808e8fd22691a23de9",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 59,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.009024+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "cce42b70f8194e52a59543405b888243",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816"
+      }
+    },
+    {
+      "sequence": 60,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.256164+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.960",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816"
+      }
+    },
+    {
+      "sequence": 61,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.260850+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "cce42b70f8194e52a59543405b888243",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 62,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.273103+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "fa41ba9fa4d04f9d88eb34b3de148f67",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817"
+      }
+    },
+    {
+      "sequence": 63,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.492029+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.961",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817"
+      }
+    },
+    {
+      "sequence": 64,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.496666+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "fa41ba9fa4d04f9d88eb34b3de148f67",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 65,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.510304+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "bd0c00889c3d40569c70475ec0f93787",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822"
+      }
+    },
+    {
+      "sequence": 66,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.776982+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.962",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822"
+      }
+    },
+    {
+      "sequence": 67,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.782605+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "bd0c00889c3d40569c70475ec0f93787",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 68,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:39.800409+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "92f2efe66bb2496898d6287d2dcce16d",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823"
+      }
+    },
+    {
+      "sequence": 69,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.038725+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.963",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823"
+      }
+    },
+    {
+      "sequence": 70,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.042908+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "92f2efe66bb2496898d6287d2dcce16d",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 71,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.053743+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "0eedc4c2286b4b9c9e29a69d41aa11ba",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828"
+      }
+    },
+    {
+      "sequence": 72,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.308578+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.964",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828"
+      }
+    },
+    {
+      "sequence": 73,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.312921+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "0eedc4c2286b4b9c9e29a69d41aa11ba",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 74,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.324349+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "14e5da23efc645749fd048185e5595ba",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829"
+      }
+    },
+    {
+      "sequence": 75,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.600984+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.965",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829"
+      }
+    },
+    {
+      "sequence": 76,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.607021+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "14e5da23efc645749fd048185e5595ba",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 77,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.632259+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "e3bfaf7c315c43b4a5981b76e658a90d",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830"
+      }
+    },
+    {
+      "sequence": 78,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.966587+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.966",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830"
+      }
+    },
+    {
+      "sequence": 79,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.971607+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "e3bfaf7c315c43b4a5981b76e658a90d",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 80,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:40.986369+00:00",
+      "kind": "association-started",
+      "detail": {
+        "attempt": "b4b3b7883bd04f898b0a9989ac7b1b9a",
+        "fault": "none",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831"
+      }
+    },
+    {
+      "sequence": 81,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:41.292041+00:00",
+      "kind": "object-reconciled",
+      "detail": {
+        "classification": "accepted",
+        "file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005661.967",
+        "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831"
+      }
+    },
+    {
+      "sequence": 82,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:41.297795+00:00",
+      "kind": "association-ended",
+      "detail": {
+        "attempt": "b4b3b7883bd04f898b0a9989ac7b1b9a",
+        "native_acknowledged": true,
+        "state": "acknowledged"
+      }
+    },
+    {
+      "sequence": 83,
+      "run_id": "32b3c57f3947465eb894ae6447b496c7",
+      "at": "2026-11-30T02:27:41.457163+00:00",
+      "kind": "run-finished",
+      "detail": {
+        "error": null,
+        "state": "completed",
+        "unacknowledged_or_missing": 0
+      }
+    }
+  ],
+  "reviews": [],
+  "reconciliation": [
+    {
+      "ordinal": 1,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005657.955",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 2,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.956",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 3,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.957",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 4,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005658.958",
+      "attempts": 2,
+      "duplicates": 1,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 5,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.960",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 6,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.961",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 7,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.962",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 8,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005659.963",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 9,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.964",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 10,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.965",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 11,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005660.966",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    },
+    {
+      "ordinal": 12,
+      "uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+      "acknowledged": 1,
+      "accepted_file": "MR.X.1.2.276.0.7230010.3.1.4.341592715.8520.1796005661.967",
+      "attempts": 1,
+      "duplicates": 0,
+      "quarantined": 0
+    }
+  ],
+  "source": {
+    "schema": 1,
+    "acquired_at": "2026-11-30T01:43:21.414102+00:00",
+    "title": "RIDER PHANTOM MRI: complete T1 Flip = 20 series",
+    "publisher": "The Cancer Imaging Archive",
+    "citation": "Jackson, Edward F. (2015). RIDER PHANTOM MRI [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/k9/tcia.2015.mi4qddhu",
+    "doi": "https://doi.org/10.7937/k9/tcia.2015.mi4qddhu",
+    "collection_url": "https://www.cancerimagingarchive.net/collection/rider-phantom-mri/",
+    "licence": "Creative Commons Attribution 3.0 Unported",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "version_scope": "Collection Version 1 (2011-11-09); one complete 12-instance series, not the full 45-series collection.",
+    "source_scope": "Scanner-acquired physical EuroSpin gel-tube phantom. Archive Patient fields are public phantom identifiers, not evidence of human subjects. No patient or clinical inference.",
+    "archive": {
+      "file": "rider-phantom-series.zip",
+      "bytes": 1380323,
+      "sha256": "ba545da3fc9fc00fed75fe8bc45eee92d8822b18bbf6301a9668610bfca4b9b8",
+      "url": "https://services.cancerimagingarchive.net/nbia-api/services/v1/getImageWithMD5Hash?SeriesInstanceUID=1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0"
+    },
+    "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+    "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+    "publisher_image_count": 12,
+    "publisher_dicom_bytes": 5952656,
+    "metadata_files": {
+      "selected-series.json": "45dbbb070f738b0d1c83ccff92f4c7c17cc7920e26f50714629aacab081fb704",
+      "publisher-sops.json": "56a44346da53fe0c8f5a9168a36775d18772522df420ee2f36ac3481dc3c0354"
+    },
+    "instances": [
+      {
+        "file": "00000001.dcm",
+        "bytes": 496060,
+        "sha256": "6a0be59ca01a3f00d36de907ca5c0d66090fec95bfb5cf89781276a95b09ff2d",
+        "publisher_md5": "76bb907e6a79f264b519b921b90f7ad7",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 1,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "-27.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "e487c8249a904a8e8a8c1920f886105cfeb2fb7f2a1878f796d27cd876cc7a38",
+        "window_center": "286",
+        "window_width": "624"
+      },
+      {
+        "file": "00000002.dcm",
+        "bytes": 496052,
+        "sha256": "22325057d4a334ee16ebdc127d6822db6bf2538066848c2c3b78fdd44a483bc0",
+        "publisher_md5": "56cbd52e89cad7bb5e6530e0913c71a2",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 10,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "17.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "bd7252b5dfdeffa22fc7d1e30a224f2f8bc8962289d141d729e78f3c9e0d10b5",
+        "window_center": "341",
+        "window_width": "735"
+      },
+      {
+        "file": "00000003.dcm",
+        "bytes": 496060,
+        "sha256": "5d94143fccb38ea1107213096c9f856897f45869c510f068a572a541d8b364ec",
+        "publisher_md5": "16ff8692dffb186ea1aadc291bea6508",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 3,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "-17.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "ed972d44bd94b19709a5fb06173ecfd12f8a84ebdeb54e8e3a6f37465f78557f",
+        "window_center": "290",
+        "window_width": "642"
+      },
+      {
+        "file": "00000004.dcm",
+        "bytes": 496052,
+        "sha256": "cee2612073bcd0b58c760b44d54d1bcef203ca842f80ea1363eb409806b97224",
+        "publisher_md5": "3924dc08b93a895f0aa3f814c4002eea",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 5,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "-7.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "ee91a523ac0c7a4514e407d356714876a93676a2c1c0225d7f2f236ed0475a11",
+        "window_center": "315",
+        "window_width": "688"
+      },
+      {
+        "file": "00000005.dcm",
+        "bytes": 496060,
+        "sha256": "3cdce6944766038231b9d2ef53ada59cfedfa422a0afea487221a276b7f79458",
+        "publisher_md5": "8e31b0e4143aa7e060fafe492116dda4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 2,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "-22.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "aaf94c23577658c8ee159aa52ebb4694302e64c7a20f87761d29192b04d92b97",
+        "window_center": "281",
+        "window_width": "604"
+      },
+      {
+        "file": "00000006.dcm",
+        "bytes": 496060,
+        "sha256": "8fd0905e9967bcecdb980bc239349c6928f2ce7c32f2a17c415225c3c1779f71",
+        "publisher_md5": "26e3e6671a25ca3c7991fb52d37f17ba",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 4,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "-12.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "2d7fab351f49be240ce9309f25a327d3f41905587b375f47f06e0cf62bfef698",
+        "window_center": "315",
+        "window_width": "679"
+      },
+      {
+        "file": "00000007.dcm",
+        "bytes": 496052,
+        "sha256": "b47267239c6a7c3781bca9366b6743fdd508b3473590bf42976b55452e7cab56",
+        "publisher_md5": "7765eb71d505dede964aa41dd30b3cab",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 8,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "7.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "852c6760aacbf735c66102a42c00bb3e5fe0a7fd4f4410b208886a366c02af5a",
+        "window_center": "330",
+        "window_width": "711"
+      },
+      {
+        "file": "00000008.dcm",
+        "bytes": 496052,
+        "sha256": "6e0a0c93f362a1c28444fcb489f4757874f1dded2f1aef50c5c5dd8342769fbf",
+        "publisher_md5": "8571be5acdabf5055e73c5b5d2ed3ce4",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 12,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "27.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "f661c408c7413951aadaf564618cbe1670bb1447fc83419e78eeceb5bef43a53",
+        "window_center": "356",
+        "window_width": "758"
+      },
+      {
+        "file": "00000009.dcm",
+        "bytes": 496052,
+        "sha256": "eadab19fee458377c0aa404c1a6e24e3516654429cc8a64a52dd34b5888bea0d",
+        "publisher_md5": "fa71bdae6370158eb73c7c7be3eab0cf",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 9,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "12.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "a0cff417b8998686d4fa8801561a1199b14b7f3bdffa45f4f91041d30c1fbbe8",
+        "window_center": "364",
+        "window_width": "780"
+      },
+      {
+        "file": "00000010.dcm",
+        "bytes": 496052,
+        "sha256": "36f19f178a168cbe49e9b8eafa06a30d3e64110e7654703cc1d48b2642e240b4",
+        "publisher_md5": "58089e8901e9be9a73a75b648bbd07fe",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 7,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "2.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "c701f4e53979b9bc393990143b9ffdea182244938a2a71a3a12eab6187c13fa2",
+        "window_center": "338",
+        "window_width": "732"
+      },
+      {
+        "file": "00000011.dcm",
+        "bytes": 496052,
+        "sha256": "fbe2e06373fb76cac0cf7e260459c97ee67c71a6509b7c04ce5a39015f558c20",
+        "publisher_md5": "45720985c5d00a3a73e2e0b2c9a0b91d",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 11,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "22.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "8d11d4e8db54c8adf784b890b09da40b054ac3f2d1821b7bf6a87182e8f6a31d",
+        "window_center": "384",
+        "window_width": "812"
+      },
+      {
+        "file": "00000012.dcm",
+        "bytes": 496052,
+        "sha256": "feb6c1657a6f048ff4ebdc3a535f117dc3b454fde8034d2267cd2ec9abea9023",
+        "publisher_md5": "dd673b984c55e1e08cc4f2bec5e5faf2",
+        "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+        "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+        "instance_number": 6,
+        "position_mm": [
+          "-154.37500003897",
+          "-189.99999996834",
+          "-2.5"
+        ],
+        "orientation": [
+          "1",
+          "-2.051034e-010",
+          "0",
+          "2.051034e-010",
+          "1",
+          "0"
+        ],
+        "rows": 512,
+        "columns": 416,
+        "pixel_spacing_mm": [
+          "0.7421875",
+          "0.7421875"
+        ],
+        "bits_allocated": 16,
+        "bits_stored": 12,
+        "high_bit": 11,
+        "pixel_representation": 0,
+        "photometric_interpretation": "MONOCHROME2",
+        "transfer_syntax_uid": "1.2.840.10008.1.2.1",
+        "pixel_data_sha256": "1dd8e8eee67b8c4127221ad8508881aea22e0b082798f3522863c315ca7053fc",
+        "window_center": "331",
+        "window_width": "716"
+      }
+    ],
+    "ordering": "Sort on ImagePositionPatient projected onto the row/column cross product; archive filenames are not slice order. InstanceNumber agrees for this selected series.",
+    "derivatives": "PNG previews/windowing are derived displays. Fault copies, transfer schedules and incidents are authored local exercises; original archive bytes remain unchanged."
+  },
+  "source_items": [
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574437076008796",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 1,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "e487c8249a904a8e8a8c1920f886105cfeb2fb7f2a1878f796d27cd876cc7a38",
+      "semantic_sha256": "eda99a8968a74652c92a10381e13c96e7dfc291ef003dd788a4fff4206d26ee2",
+      "sha256": "6a0be59ca01a3f00d36de907ca5c0d66090fec95bfb5cf89781276a95b09ff2d",
+      "bytes": 496060,
+      "file": "00000001.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "-27.5"
+      ],
+      "window_center": "286",
+      "window_width": "624"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574465169808802",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 2,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "aaf94c23577658c8ee159aa52ebb4694302e64c7a20f87761d29192b04d92b97",
+      "semantic_sha256": "ab6086a2d4f83ebb17545c6a7f4c319cb906a51c49b0198d9ab4fbb1da2414da",
+      "sha256": "3cdce6944766038231b9d2ef53ada59cfedfa422a0afea487221a276b7f79458",
+      "bytes": 496060,
+      "file": "00000005.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "-22.5"
+      ],
+      "window_center": "281",
+      "window_width": "604"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574516553808810",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 3,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "ed972d44bd94b19709a5fb06173ecfd12f8a84ebdeb54e8e3a6f37465f78557f",
+      "semantic_sha256": "72de84e6a2d6dae092bd4953c35a65ec52588368d45ec62ff8a5f59c690c87f6",
+      "sha256": "5d94143fccb38ea1107213096c9f856897f45869c510f068a572a541d8b364ec",
+      "bytes": 496060,
+      "file": "00000003.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "-17.5"
+      ],
+      "window_center": "290",
+      "window_width": "642"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574522828708811",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 4,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "2d7fab351f49be240ce9309f25a327d3f41905587b375f47f06e0cf62bfef698",
+      "semantic_sha256": "a20db7839a094b17f48604bfba2b2f4268bfd86404c20efbad5b4536db1b9a55",
+      "sha256": "8fd0905e9967bcecdb980bc239349c6928f2ce7c32f2a17c415225c3c1779f71",
+      "bytes": 496060,
+      "file": "00000006.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "-12.5"
+      ],
+      "window_center": "315",
+      "window_width": "679"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574581494208816",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 5,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "ee91a523ac0c7a4514e407d356714876a93676a2c1c0225d7f2f236ed0475a11",
+      "semantic_sha256": "461c276d2b09c0dd36c4e2566cf8a468744c925d78205096dc6d88f04be0103c",
+      "sha256": "cee2612073bcd0b58c760b44d54d1bcef203ca842f80ea1363eb409806b97224",
+      "bytes": 496052,
+      "file": "00000004.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "-7.5"
+      ],
+      "window_center": "315",
+      "window_width": "688"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574588924208817",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 6,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "1dd8e8eee67b8c4127221ad8508881aea22e0b082798f3522863c315ca7053fc",
+      "semantic_sha256": "50d4468431e0e4adb65ed58bd685c061f0cee5634965268e8390d2b3d743ccf3",
+      "sha256": "feb6c1657a6f048ff4ebdc3a535f117dc3b454fde8034d2267cd2ec9abea9023",
+      "bytes": 496052,
+      "file": "00000012.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "-2.5"
+      ],
+      "window_center": "331",
+      "window_width": "716"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574646934408822",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 7,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "c701f4e53979b9bc393990143b9ffdea182244938a2a71a3a12eab6187c13fa2",
+      "semantic_sha256": "a127f3c5444e005f7b4a2d38a00d41490be1365cb1220dbe9ad60ec2bf3afd59",
+      "sha256": "36f19f178a168cbe49e9b8eafa06a30d3e64110e7654703cc1d48b2642e240b4",
+      "bytes": 496052,
+      "file": "00000010.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "2.5"
+      ],
+      "window_center": "338",
+      "window_width": "732"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574653757008823",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 8,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "852c6760aacbf735c66102a42c00bb3e5fe0a7fd4f4410b208886a366c02af5a",
+      "semantic_sha256": "c71d965aec75a39c91dab89277f73fcf566ba8d331e2a5cbe6a25f9dfc83cb3c",
+      "sha256": "b47267239c6a7c3781bca9366b6743fdd508b3473590bf42976b55452e7cab56",
+      "bytes": 496052,
+      "file": "00000007.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "7.5"
+      ],
+      "window_center": "330",
+      "window_width": "711"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574691769708828",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 9,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "a0cff417b8998686d4fa8801561a1199b14b7f3bdffa45f4f91041d30c1fbbe8",
+      "semantic_sha256": "6c2a63661fb50fd127dc968933a9d8082743af4c621a36cd476c5c21be8a18bc",
+      "sha256": "eadab19fee458377c0aa404c1a6e24e3516654429cc8a64a52dd34b5888bea0d",
+      "bytes": 496052,
+      "file": "00000009.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "12.5"
+      ],
+      "window_center": "364",
+      "window_width": "780"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574695126308829",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 10,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "bd7252b5dfdeffa22fc7d1e30a224f2f8bc8962289d141d729e78f3c9e0d10b5",
+      "semantic_sha256": "d639dda530da9fe760b50966795ac03c3f1f2b6bcad86a2ddfc2e8f7c4e4faa4",
+      "sha256": "22325057d4a334ee16ebdc127d6822db6bf2538066848c2c3b78fdd44a483bc0",
+      "bytes": 496052,
+      "file": "00000002.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "17.5"
+      ],
+      "window_center": "341",
+      "window_width": "735"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574724868908830",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 11,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "8d11d4e8db54c8adf784b890b09da40b054ac3f2d1821b7bf6a87182e8f6a31d",
+      "semantic_sha256": "5090693947d6c47a5c776e6b3bdb0bd742b2fa4597e5bb86959455f3028e2dfd",
+      "sha256": "fbe2e06373fb76cac0cf7e260459c97ee67c71a6509b7c04ce5a39015f558c20",
+      "bytes": 496052,
+      "file": "00000011.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "22.5"
+      ],
+      "window_center": "384",
+      "window_width": "812"
+    },
+    {
+      "sop_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574728139808831",
+      "sop_class_uid": "1.2.840.10008.5.1.4.1.1.4",
+      "study_instance_uid": "1.3.12.2.1107.5.2.31.30165.30000008083115454467100000007",
+      "series_instance_uid": "1.3.12.2.1107.5.2.31.30165.2008083111574514678808807.0.0.0",
+      "instance_number": 12,
+      "rows": 512,
+      "columns": 416,
+      "pixel_data_sha256": "f661c408c7413951aadaf564618cbe1670bb1447fc83419e78eeceb5bef43a53",
+      "semantic_sha256": "fe74ddfd0772843ccab9028b764f5aa9bd1390856a065980a80e90eb026ea2bb",
+      "sha256": "6e0a0c93f362a1c28444fcb489f4757874f1dded2f1aef50c5c5dd8342769fbf",
+      "bytes": 496052,
+      "file": "00000008.dcm",
+      "position_mm": [
+        "-154.37500003897",
+        "-189.99999996834",
+        "27.5"
+      ],
+      "window_center": "356",
+      "window_width": "758"
+    }
+  ],
+  "scope": "Real public physical-phantom DICOM objects; authored loopback failure scenarios. Native C-STORE acknowledgement and application acceptance are separate facts."
+}

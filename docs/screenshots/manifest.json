@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-11-30T02:48:38.804355+00:00",
+  "capture_method": "Actual local CUA screenshots by the parent reviewer; no local Playwright or generated mockups.",
+  "main_run_id": "db484bee39aa4e1abedbf1ab9b98cf62",
+  "method_id": "7a2a97b722f87f9510d20322fbbc3b1a2d42b93992e4cce7415a31540ca42443",
+  "source_bindings": {
+    "web/index.html": "60a410eba27ab4443ec80436fca1716a4789fe385dc48b290b4d489ace4da557",
+    "web/app.js": "d39f3212554cacb7c35e5ed5e95c09d08d9ca480abcd37ea93b8bd34905c4d51",
+    "web/style.css": "d506608812928ba2af9658c21fb8eeb434e38f0ae897a1e7b76ef912b7a9a85c",
+    "web/legacy-dark.css": "4650501ceb5b8d5b8a92a3fa8ae1ec28d513d3d9b13562a5839ed3e4f9be15e2",
+    "web/fonts/manifest.json": "ee018f2fa4372d4520bc4325a5360d8d2fe472a2380a1b8969a0ad8523c9a63a",
+    "evidence/ui-revisions/pre-responsive/style.css": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b"
+  },
+  "captures": [
+    {
+      "file": "new-transfer.jpg",
+      "bytes": 45207,
+      "sha256": "35062c6229c3041f2004f83f506650cd2c3b2adfc34821189a7f99772cf7196d",
+      "dimensions_px": [
+        1280,
+        720
+      ],
+      "file_modified_utc": "2026-11-30T02:30:15.929871+00:00",
+      "description": "Actual new-transfer dialog configured with the authored same-UID pixel conflict targeting spatial instance 6.",
+      "capture_stage": "before-mobile-containment",
+      "css_path": "evidence/ui-revisions/pre-responsive/style.css",
+      "css_sha256": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "conflict-overview.jpg",
+      "bytes": 61042,
+      "sha256": "f6701b07b77ba5bda1fc08b4b088dd8cb4b5d8720cd05b72c1d1191986a44388",
+      "dimensions_px": [
+        1265,
+        712
+      ],
+      "file_modified_utc": "2026-11-30T02:30:31.296783+00:00",
+      "description": "Actual initial run: 11 application-accepted UIDs and one quarantined same-UID pixel conflict. Image shows the unchanged original source.",
+      "capture_stage": "before-mobile-containment",
+      "css_path": "evidence/ui-revisions/pre-responsive/style.css",
+      "css_sha256": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "associations.jpg",
+      "bytes": 63469,
+      "sha256": "56fd778c212b44d6399e3a5d5bf93dd8724777b403ceae7b45ae19d82bd457c3",
+      "dimensions_px": [
+        1265,
+        712
+      ],
+      "file_modified_utc": "2026-11-30T02:39:32.186743+00:00",
+      "description": "Actual native association trace for the selected instance, distinguishing successful native storage from application quarantine.",
+      "capture_stage": "before-mobile-containment",
+      "css_path": "evidence/ui-revisions/pre-responsive/style.css",
+      "css_sha256": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "quarantine.jpg",
+      "bytes": 69533,
+      "sha256": "1bc9db7cc677f10bfbdef7fa5677a8594117183c89a8666ccbf2bacad34749b0",
+      "dimensions_px": [
+        1265,
+        712
+      ],
+      "file_modified_utc": "2026-11-30T02:30:40.043213+00:00",
+      "description": "Retained conflicting received object and its source/received evidence; no clinical interpretation.",
+      "capture_stage": "before-mobile-containment",
+      "css_path": "evidence/ui-revisions/pre-responsive/style.css",
+      "css_sha256": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "recovered-overview.jpg",
+      "bytes": 66213,
+      "sha256": "3f43e48ece0b6e4e02830dc2dda2767c4426a6f2c44df1da877669b373d45bb4",
+      "dimensions_px": [
+        1265,
+        712
+      ],
+      "file_modified_utc": "2026-11-30T02:38:11.726887+00:00",
+      "description": "Same run after operator resume: 12 accepted/acknowledged UIDs and 13 physical receipts; conflicting file remains quarantined.",
+      "capture_stage": "before-mobile-containment",
+      "css_path": "evidence/ui-revisions/pre-responsive/style.css",
+      "css_sha256": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "incident-review.jpg",
+      "bytes": 49544,
+      "sha256": "975e95e171ee1e1a6f91594276a716c6a14885d9a989b399343adb17ef6bc298",
+      "dimensions_px": [
+        1280,
+        720
+      ],
+      "file_modified_utc": "2026-11-30T02:43:53.456455+00:00",
+      "description": "Saved final resolved note at revision 2; screenshot was refreshed after the CSS correction.",
+      "capture_stage": "after-mobile-containment",
+      "css_path": "web/style.css",
+      "css_sha256": "d506608812928ba2af9658c21fb8eeb434e38f0ae897a1e7b76ef912b7a9a85c",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "revision-conflict.jpg",
+      "bytes": 43252,
+      "sha256": "907ce2ad72c97e845f407260398dd630d018f19ac345425589720a8b2c203a1a",
+      "dimensions_px": [
+        1280,
+        720
+      ],
+      "file_modified_utc": "2026-11-30T02:31:11.904482+00:00",
+      "description": "Real concurrent stale review save rejected with HTTP 409 and the draft preserved. This earlier screen uses the preserved pre-responsive CSS.",
+      "capture_stage": "before-mobile-containment",
+      "css_path": "evidence/ui-revisions/pre-responsive/style.css",
+      "css_sha256": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "reconciliation.jpg",
+      "bytes": 48823,
+      "sha256": "5bfea753dc14a650e03de6879ebb610fa4afc53ffac2b7dc6dd740fbbb55d2ff",
+      "dimensions_px": [
+        1265,
+        712
+      ],
+      "file_modified_utc": "2026-11-30T02:44:17.651220+00:00",
+      "description": "Final 12-row SQLite reconciliation, including instance 6 with two attempts and one quarantined file.",
+      "capture_stage": "after-mobile-containment",
+      "css_path": "web/style.css",
+      "css_sha256": "d506608812928ba2af9658c21fb8eeb434e38f0ae897a1e7b76ef912b7a9a85c",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "pixel-inspection.jpg",
+      "bytes": 70092,
+      "sha256": "9f94edc1b67f31ba17f342da714ba3e0813a9556dc0ba08e09946862a7a80090",
+      "dimensions_px": [
+        1265,
+        712
+      ],
+      "file_modified_utc": "2026-11-30T02:43:14.583402+00:00",
+      "description": "Actual source instance 6, row 256 column 208: stored value 599, bytes 57 02 little-endian; display center 332 and width 715 do not change source pixels.",
+      "capture_stage": "after-mobile-containment",
+      "css_path": "web/style.css",
+      "css_sha256": "d506608812928ba2af9658c21fb8eeb434e38f0ae897a1e7b76ef912b7a9a85c",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "source.jpg",
+      "bytes": 79030,
+      "sha256": "7325311800992735a0e79178f98ae1ff11f305b39cb50a5def68fcf20be82780",
+      "dimensions_px": [
+        1280,
+        720
+      ],
+      "file_modified_utc": "2026-11-30T02:39:05.048666+00:00",
+      "description": "Actual source and interpretation dialog with the complete physical-phantom series, attribution, geometry and receipt boundaries.",
+      "capture_stage": "before-mobile-containment",
+      "css_path": "evidence/ui-revisions/pre-responsive/style.css",
+      "css_sha256": "4bbe15f185e97e0fe6bf0516f710b04d8c9f7c35368a819424ccfa21531bae9b",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    },
+    {
+      "file": "mobile.jpg",
+      "bytes": 31357,
+      "sha256": "609a9798bde0daab6d4133237c7d8079270a7cfddf9b8ae8788c1180ebcc09f9",
+      "dimensions_px": [
+        375,
+        812
+      ],
+      "file_modified_utc": "2026-11-30T02:41:57.671278+00:00",
+      "description": "Final mobile image-led overview after containment correction, with no document overflow.",
+      "capture_stage": "after-mobile-containment",
+      "css_path": "web/style.css",
+      "css_sha256": "d506608812928ba2af9658c21fb8eeb434e38f0ae897a1e7b76ef912b7a9a85c",
+      "viewport_scope": "Requested mobile viewport 390 x 844; observed document client/scroll width 375/375. JPEG dimensions are independently measured."
+    },
+    {
+      "file": "mobile-evidence.jpg",
+      "bytes": 41156,
+      "sha256": "c11838ad395c4917b0cb3e314f0a74a05400ef8f12dfd080d771ee77b19965f0",
+      "dimensions_px": [
+        375,
+        812
+      ],
+      "file_modified_utc": "2026-11-30T02:42:02.883048+00:00",
+      "description": "Final recovered-conflict mobile association trace; both attempts fit the page and the PDU traces scroll internally.",
+      "capture_stage": "after-mobile-containment",
+      "css_path": "web/style.css",
+      "css_sha256": "d506608812928ba2af9658c21fb8eeb434e38f0ae897a1e7b76ef912b7a9a85c",
+      "viewport_scope": "Requested mobile viewport 390 x 844; observed document client/scroll width 375/375. JPEG dimensions are independently measured."
+    },
+    {
+      "file": "legacy.jpg",
+      "bytes": 58767,
+      "sha256": "1e20cfb34a819d91c670c8acd82fff019188ceb519c6a566afbe55f5346ce17b",
+      "dimensions_px": [
+        1265,
+        712
+      ],
+      "file_modified_utc": "2026-11-30T02:41:44.059148+00:00",
+      "description": "Preserved fictional outbox: notebook 3 and pen 5 applied once after lost acknowledgement, then duplicate retry acknowledged without changing inventory.",
+      "capture_stage": "separate-final-legacy-override",
+      "css_path": "web/legacy-dark.css",
+      "css_sha256": "4650501ceb5b8d5b8a92a3fa8ae1ec28d513d3d9b13562a5839ed3e4f9be15e2",
+      "viewport_scope": "Normal desktop browser surface; observed document 1265 x 712, modal captures 1280 x 720. No explicit desktop viewport override was requested; exact JPEG dimensions are measured."
+    }
+  ],
+  "chronology": "Seven desktop captures precede the mobile-only intrinsic-grid containment fix; five main-app captures follow it. The exact earlier CSS is retained. The legacy capture uses its separate final override. No core/native method, source data or downloaded receipt was changed by this correction.",
+  "image_scope": "Windowed previews of scanner-acquired physical-phantom source data; not patient or diagnostic images. Retained JPEG bytes are unedited."
+}

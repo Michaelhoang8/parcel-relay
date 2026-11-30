@@ -1,0 +1,161 @@
+@font-face {
+  font-family: "Public Sans";
+  src: url("/fonts/PublicSans.ttf") format("truetype");
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: "DM Mono";
+  src: url("/fonts/DMMono-Regular.ttf") format("truetype");
+}
+:root {
+  color-scheme: dark;
+  color: #edf1f4;
+  background: #0d1014;
+  font-family: "Public Sans", sans-serif;
+}
+body,
+main {
+  background: #0d1014;
+  color: #edf1f4;
+}
+header,
+.delivery,
+.stage,
+.store,
+dialog,
+.event,
+.shipment,
+article,
+section,
+input,
+select,
+textarea {
+  background-color: #171e26;
+  color: #edf1f4;
+  border-color: #3a4753;
+}
+button {
+  background: #24313d;
+  color: #edf1f4;
+  border-color: #526572;
+  font-family: inherit;
+}
+button.primary {
+  background: #a5d5e0;
+  color: #101b21;
+}
+code,
+pre,
+.eyebrow {
+  font-family: "DM Mono", monospace;
+}
+table,
+th,
+td {
+  border-color: #3a4753;
+  background-color: transparent;
+  color: #edf1f4;
+}
+.legacy-banner {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding: 0.85rem 4%;
+  border-bottom: 1px solid #3a4753;
+  color: #a5b1bd;
+  font-size: 0.8125rem;
+}
+.legacy-banner a {
+  color: #a5d5e0;
+}
+.muted,
+.eyebrow,
+.stage span,
+#message {
+  color: #b3c0cb;
+}
+dialog::backdrop {
+  background: #020507c9;
+}
+.transfer-track,
+.parcel,
+.total {
+  background: #171e26;
+  border-color: #3a4753;
+  box-shadow: none;
+}
+.stage {
+  background: transparent;
+}
+.stage i {
+  background: #171e26;
+  border-color: #607482;
+}
+.stage.complete i,
+.track-line span {
+  background: #a5d5e0;
+  border-color: #a5d5e0;
+  box-shadow: none;
+}
+.stage.complete i::after {
+  border-color: #101b21;
+}
+.track-line {
+  background: #3a4753;
+}
+.stage strong,
+.stage.complete strong,
+.total b {
+  color: #edf1f4;
+}
+.parcel[aria-pressed="true"],
+button:hover {
+  background: #263b46;
+  border-color: #a5d5e0;
+  box-shadow: none;
+}
+.parcel::after {
+  background: #526c7b;
+}
+.parcel-number,
+.number,
+.total b,
+.total span,
+.heading > span:last-child,
+textarea,
+code {
+  font-family: "DM Mono", monospace;
+}
+.parcel-number,
+.number {
+  color: #a5d5e0;
+}
+.total span,
+.parcel small,
+.caption,
+.empty,
+.receipt,
+.heading > span:last-child,
+.stage span {
+  color: #b3c0cb;
+  font-size: 0.8125rem;
+}
+input,
+select,
+textarea,
+.stage strong,
+button {
+  font-size: 0.875rem;
+}
+.stations article + article,
+.receipt,
+th,
+td {
+  border-color: #3a4753;
+}
+tbody tr:hover {
+  background: #25313c;
+}
+.error {
+  color: #efa5a5 !important;
+}

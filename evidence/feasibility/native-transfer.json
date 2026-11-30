@@ -1,0 +1,16 @@
+{
+  "version": "$dcmtk: storescp v3.7.1 2026-10-15 $\n\nstorescp: DICOM storage (C-STORE) SCP\n\nHost type: x64-Windows\nCode page: 437 (OEM) / 1252 (ANSI)\nBuild options: cxx11 (stl) threads lfs builtin-dict dcmdictpath\n\nExternal libraries used: none\n",
+  "receiver_pid": 5924,
+  "listener": {
+    "LocalAddress": "127.0.0.1",
+    "LocalPort": 54742
+  },
+  "source_instances": 12,
+  "physical_received_objects": 13,
+  "unique_sop_uids": 12,
+  "decoded_pixel_values": 2768896,
+  "pixel_bytes_all_match_original": true,
+  "sender_exit": 0,
+  "duplicate_exit": 0,
+  "scope": "Actual native local C-STORE, complete public phantom series and repeated first SOP. Duplicate physical objects are retained by DCMTK unique-filename mode; application reconciliation not implemented in this feasibility probe."
+}

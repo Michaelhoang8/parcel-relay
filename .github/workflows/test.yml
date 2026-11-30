@@ -1,25 +1,69 @@
-name: Tests
+name: Native transfer and independent verification
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  verify:
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 5
+  native:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
-        python: ['3.11', '3.13']
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
     env:
       PYTHONUTF8: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python }}
+          python-version: '3.13'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: ilammy/msvc-dev-cmd@v1
+        if: runner.os == 'Windows'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/bootstrap.py --ninja ninja --jobs 2
       - run: python -m unittest discover -s tests -v
-      - run: npm run check
+      - run: python -m unittest discover -s tests -v
+        working-directory: legacy
+      - run: node --check web/app.js
+      - run: node --check legacy/app.js
+      - run: python scripts/verify_qualification.py --folder evidence/qualification --report .runtime/retained-oracle.json
+      - run: python scripts/verify_browser_exports.py --report .runtime/retained-browser-oracle.json
+      - run: python scripts/qualify.py --workspace .runtime/ci-qualification --output .runtime/ci-evidence
+      - run: python scripts/verify_qualification.py --folder .runtime/ci-evidence --report .runtime/ci-evidence/independent-oracle.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-${{ runner.os }}
+          include-hidden-files: true
+          path: |
+            .runtime/ci-evidence
+            .runtime/ci-qualification/**/*.log
+            .runtime/native-manifest.json
+            .runtime/retained-oracle.json
+            .runtime/retained-browser-oracle.json
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt playwright==1.58.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/bootstrap.py --ninja ninja --jobs 2
+      - run: python scripts/verify_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chromium-workflow
+          include-hidden-files: true
+          path: |
+            .runtime/browser-artifacts
+            .runtime/browser-workspace/**/*.log
+            .runtime/native-manifest.json

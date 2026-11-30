@@ -1,0 +1,72 @@
+{
+  "schema": "parcel-lifecycle-review/v1",
+  "reviewed_utc": "2026-11-30T02:37:22.036900+00:00",
+  "reviewer": "Independent detection_engineering peer",
+  "scope": "Read-only source review of receipt versus native acknowledgement, SQLite effects, worker-token fencing, queue admission, source-byte identity and owned native lifecycle. No native process, test, HTTP, browser or live database execution was performed by this reviewer.",
+  "method_reported_by_owner": "7a2a97b722f87f9510d20322fbbc3b1a2d42b93992e4cce7415a31540ca42443",
+  "resolved_findings": [
+    {
+      "finding": "Retry could bypass the four-active-job admission cap.",
+      "resolution": "Store.retry now checks the same queued/running count inside its transaction before changing state."
+    },
+    {
+      "finding": "Directory/log setup outside the worker loop failure boundary could kill the service loop and strand active work.",
+      "resolution": "Setup is inside the guarded boundary; failure records a terminal receipt, and finally closes/reaps owned resources."
+    },
+    {
+      "finding": "Catalog parsed manifest bytes and reopened the file to compute identity, allowing parsed content and hash to diverge.",
+      "resolution": "The original accepted manifest_bytes are retained for parsing and hashing; selected publisher archive bytes are held in memory."
+    },
+    {
+      "finding": "Receiver metadata/event setup after process creation was outside close-on-failure protection.",
+      "resolution": "Readiness, process metadata and token-fenced receiver-start event run within one try; any failure closes the owned receiver."
+    }
+  ],
+  "observations": [
+    "Native C-STORE acknowledgement and application-level accepted UID projection remain separate facts.",
+    "Receipt insertion and accepted UID effects are transactional; duplicate deliveries can be retained without duplicating effects.",
+    "Same-UID conflicting content is quarantined rather than overwriting accepted source identity.",
+    "Worker-token and local OS ownership fences are local coordination, not distributed delivery guarantees.",
+    "The worker uses base Python with explicit accepted package paths to avoid virtualenv redirector PID ambiguity on Windows."
+  ],
+  "limits": [
+    "The final HTTP header-admission fix and its idle/drip regressions were reported by the owner and are outside this source review.",
+    "The reviewer did not independently decode publisher DICOM files, inspect a live receiver, replay seven qualification snapshots or execute the owner test suite.",
+    "No clinical, hospital integration, production security or arbitrary DICOM profile claim is assessed."
+  ],
+  "remaining_material_findings": [],
+  "files": [
+    {
+      "file": "relay/store.py",
+      "sha256_lf": "9e691292742974257f437491357fa9daa73ce305678391c55b40da608fe22d03"
+    },
+    {
+      "file": "relay/service.py",
+      "sha256_lf": "33cadc6197cf2afd110f34b9da24e3fdc321d69b2c94fddf108141eef7775d6a"
+    },
+    {
+      "file": "relay/worker.py",
+      "sha256_lf": "ec2f5ed01559f3de3e44389787eea36c12e5c845bf176041a7b64cbdfe3118dd"
+    },
+    {
+      "file": "relay/native.py",
+      "sha256_lf": "df4f076c59b4a3fa793986a82d5f138cde3399d9d00b63050b5186557a4faa05"
+    },
+    {
+      "file": "relay/guardian.py",
+      "sha256_lf": "f387730dbee9328d9d949e92378d68bd96e239998e84154602043cc4a1f2afb6"
+    },
+    {
+      "file": "relay/proxy.py",
+      "sha256_lf": "c7e92995d4726c9bc7995c97409e13d277f2be7c329d49db5522edb4571f9c5b"
+    },
+    {
+      "file": "relay/source.py",
+      "sha256_lf": "bbb9cd46f70740a46004c2adc9b7e3d541b82ea04fe6fa6dce07bafaa6056360"
+    },
+    {
+      "file": "relay/contract.py",
+      "sha256_lf": "9e3e63dea2145b052af84739f3247f7bb7731f5f619691d5c35668768f4f1666"
+    }
+  ]
+}

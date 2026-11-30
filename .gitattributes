@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.zip binary
+*.jpg binary
+*.png binary
+*.ttf binary
+*.mp4 binary
+*.webm binary
+web/fonts/*OFL.txt -text -whitespace
+sources/notices/** -text -whitespace
+sources/*.json -text -whitespace
+evidence/** -text -whitespace

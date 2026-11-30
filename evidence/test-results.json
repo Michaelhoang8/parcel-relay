@@ -1,0 +1,56 @@
+{
+  "recorded_at": "2026-11-30T02:49:24.323573+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.17",
+  "application_and_oracle": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 38,
+    "duration_seconds": 10.603,
+    "log": "tests.log",
+    "log_sha256": "1a43f89702f09ce39875bb6a8d84624cba6ab44a21f735060745c3dd294adc8a",
+    "test_sources": {
+      "tests/test_browser_evidence.py": "e4b6c9027e2e0322aaa6bbca728f93c6d682465bf6f44719e1e41f3534dbccc2",
+      "tests/test_contract_store.py": "afa7aa324b521aafb3ab0fcab5e72b0935ae5b925f26df58fa2252379f5038cd",
+      "tests/test_http_lifecycle.py": "8fbd430a0a420f972c188a42c6afee0114b0cf35072def2e00d4d982e9a1baec",
+      "tests/test_oracle.py": "da508ef2a23076a620aaa3910ae83b6e37773250bcac940d2c2f0517525fd45c"
+    },
+    "source_note": "A subsequent E402 suppression comment in test_browser_evidence.py does not alter the executed code; all test logic is unchanged."
+  },
+  "preserved_legacy": {
+    "command": "python -m unittest discover -s tests -v",
+    "working_directory": "legacy",
+    "passed": 10,
+    "scope": "Actual local invocation observed in execution output; no retained raw log is invented.",
+    "test_sources": {
+      "legacy/tests/test_http.py": "bebe85abc47dc8652aca0fac591a1432fd03e410769573a7a36ec87f8e67a382",
+      "legacy/tests/test_store.py": "3b583b821368978ab4862197719d81ea3ccdf969383bf93bee2d54b39dab4ea3"
+    }
+  },
+  "browser": "Local CUA belongs to parent reviewer; hosted Playwright configuration is not a completed hosted run.",
+  "oracle_followup": {
+    "change": "CLI reads the export once for both parsing and hashing; qualification report binds both independent verifier source files. No application/native method change.",
+    "command": "python -m unittest discover -s tests -p test_oracle.py -v",
+    "passed": 13,
+    "verifier_sources": {
+      "scripts/verify_transfer.py": "09947444a6bf8eefa6f598546572ea0c0dd4595d8002b3cf8bb4bb4841aa0c71",
+      "scripts/verify_qualification.py": "d8c65e9c4b90e91cbad1694f03406ce3014a26f2255bc5da612aa39ec667d4b8"
+    }
+  },
+  "prior_application_and_oracle": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 33,
+    "log": "tests-initial-33.log",
+    "log_sha256": "80508938ce2081b6eb7025a2c3439e39b88614a8f2b78c9e86f05e014f82c798",
+    "test_sources": {
+      "tests/test_contract_store.py": "afa7aa324b521aafb3ab0fcab5e72b0935ae5b925f26df58fa2252379f5038cd",
+      "tests/test_http_lifecycle.py": "8fbd430a0a420f972c188a42c6afee0114b0cf35072def2e00d4d982e9a1baec",
+      "tests/test_oracle.py": "da508ef2a23076a620aaa3910ae83b6e37773250bcac940d2c2f0517525fd45c"
+    }
+  },
+  "hosted_browser_authored": {
+    "path": "scripts/verify_browser.py",
+    "sha256": "78c84484325ce52bf2cbb7069301d411695dcce35522d45e5a3f252b6da15ca8",
+    "syntax_check": "Passed using ast.parse; not imported or executed locally.",
+    "scope": "Adds actual hosted recovery of a conflict, followed by mobile Associations/Reconciliation/Quarantine child and document geometry assertions. Hosted execution remains pending publication."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "employer": "Intelerad",
+  "title": "System Support Analyst I (830am-5pm ET Wed-Sun) - Bilingual (English/French)",
+  "url": "https://jobs.smartrecruiters.com/Intelerad/744000163274603",
+  "api_url": "https://api.smartrecruiters.com/v1/companies/Intelerad/postings/744000163274603",
+  "job_id": "744000163274603",
+  "released_at": "2026-11-23T16:44:07.539Z",
+  "verified_at": "2026-11-30T01:43:21.415424+00:00",
+  "primary_status": "Full employer page and public API HTTP 200; primary page displays I\u2019m interested. No application submitted.",
+  "location": {
+    "city": "Remote",
+    "region": "CANADA",
+    "country": "ca",
+    "remote": false,
+    "hybrid": true,
+    "hybridDescription": "Remote work - must be based within Canada",
+    "fullLocation": "Remote, CANADA, Canada"
+  },
+  "location_interpretation": "API flags hybrid=true/remote=false, but its own hybridDescription explicitly says Remote work - must be based within Canada, consistent with employer body. Preserve this distinction.",
+  "requirements_scope": "1+ year Windows administration and technical support; English/French fluency; Wednesday\u2013Sunday 08:30\u201317:00 ET. This project does not supply language proficiency or client-facing work experience.",
+  "project_mapping": [
+    "Diagnose actual local DICOM transfer failures using native logs and explicit receipt boundaries.",
+    "Use real SQLite queries to reconcile source instances, transfer attempts, received bytes and incidents.",
+    "Document reproducible failure, restart and escalation evidence plus scoped knowledge-base resolutions."
+  ],
+  "limits": [
+    "Independent portfolio project, no employer affiliation or InteleShare access.",
+    "No SQL Server, ServiceNow, HL7, hospital network, HIPAA certification or clinical deployment claim."
+  ],
+  "primary_api_sha256": "7392a5ef3b2ae32ad053e3daebda898f77043a61128f88b203a42c05b4577a41"
+}

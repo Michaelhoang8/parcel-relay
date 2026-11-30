@@ -1,0 +1,17 @@
+{
+  "pydicom-LICENSE.txt": {
+    "package": "pydicom",
+    "version": "3.0.1",
+    "sha256": "39b3259cb15151df25167119087df1fef33624765e639af42447ba6fe86dada3"
+  },
+  "NumPy-LICENSE.txt": {
+    "package": "numpy",
+    "version": "2.3.5",
+    "sha256": "596b953e1dcbe829b32ae444387efa15003fc6abdeca8a2179f364a6364c286e"
+  },
+  "Pillow-LICENSE.txt": {
+    "package": "Pillow",
+    "version": "12.0.0",
+    "sha256": "9a083a15f1026b3d7096629be74f79cc80544ebf443e652d434c19f2594574d7"
+  }
+}

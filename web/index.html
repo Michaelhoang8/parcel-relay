@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Parcel Relay — DICOM transfer review</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <a href="/" class="brand"
+        >Parcel Relay<span>DICOM transfer review</span></a
+      >
+      <nav aria-label="Workspace">
+        <button id="source-open">Source &amp; scope</button
+        ><button id="new-open" class="primary">New transfer</button>
+      </nav>
+    </header>
+    <main>
+      <section class="study-heading" aria-label="Selected transfer">
+        <div>
+          <p class="eyebrow">RIDER PHANTOM MRI / T1 FLIP = 20</p>
+          <h1 id="run-title">Inspect a complete series.</h1>
+        </div>
+        <label class="history-label"
+          >Transfer history<select id="history">
+            <option value="">No transfers yet</option>
+          </select></label
+        >
+      </section>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <section class="runline" aria-label="Transfer state">
+        <span id="run-state" class="state">Ready</span
+        ><span id="run-summary"
+          >12 source instances · 512 rows × 416 columns</span
+        >
+        <div class="run-actions">
+          <button id="resume" hidden>Resume transfer</button
+          ><button id="cancel" hidden>Cancel</button
+          ><button id="review-open" disabled>Incident note</button
+          ><a id="export" class="button disabled" aria-disabled="true"
+            >Export receipt</a
+          >
+        </div>
+      </section>
+      <section class="workspace" aria-label="Image and delivery inspection">
+        <div class="image-workspace">
+          <div class="viewer-heading">
+            <span>Source image <strong id="slice-heading">1 / 12</strong></span
+            ><span id="position">z −27.5 mm</span>
+          </div>
+          <div class="image-and-strip">
+            <div
+              id="filmstrip"
+              class="filmstrip"
+              aria-label="Spatially ordered source instances"
+            ></div>
+            <div class="image-stage">
+              <div class="image-meta">
+                <span>MR · PHYSICAL PHANTOM</span><span>MONOCHROME2</span>
+              </div>
+              <img
+                id="phantom"
+                src="/api/images/1.png"
+                alt="Scanner-acquired physical gel-tube phantom, source instance 1"
+                draggable="false"
+              />
+              <div class="pixel-readout" id="pixel-readout">
+                Select a pixel to inspect its stored value.
+              </div>
+            </div>
+          </div>
+          <div class="image-controls">
+            <label
+              >Window center
+              <output id="center-value" aria-hidden="true">286</output
+              ><input
+                id="center"
+                aria-label="Window center"
+                type="range"
+                min="0"
+                max="4095"
+                value="286"
+            /></label>
+            <label
+              >Window width
+              <output id="width-value" aria-hidden="true">624</output
+              ><input
+                id="width"
+                aria-label="Window width"
+                type="range"
+                min="1"
+                max="4096"
+                value="624"
+            /></label>
+            <button id="reset-window">Source window</button>
+          </div>
+          <p class="image-caption">
+            Original source pixels. Display windowing is a derived preview;
+            stored values are unchanged.
+          </p>
+        </div>
+        <aside class="delivery-panel" aria-label="Instance delivery ledger">
+          <div class="panel-heading">
+            <h2>Instance ledger</h2>
+            <span id="accepted-count">0 / 12 accepted</span>
+          </div>
+          <div class="ledger-labels">
+            <span>Slice / z mm</span><span>Application receipt</span>
+          </div>
+          <div id="instance-ledger"></div>
+          <div class="selected-identity">
+            <span class="eyebrow">Selected SOP Instance UID</span
+            ><code id="selected-uid"></code>
+            <p id="selected-fact"></p>
+          </div>
+        </aside>
+      </section>
+      <section class="detail-section" aria-label="Transfer evidence">
+        <div class="details-heading">
+          <div role="tablist" aria-label="Evidence view">
+            <button role="tab" aria-selected="true" data-tab="associations">
+              Associations</button
+            ><button role="tab" aria-selected="false" data-tab="reconciliation">
+              Reconciliation</button
+            ><button role="tab" aria-selected="false" data-tab="quarantine">
+              Quarantine
+            </button>
+          </div>
+          <span id="detail-hint"
+            >Select an instance to inspect its network attempts.</span
+          >
+        </div>
+        <div id="detail-content"></div>
+      </section>
+      <footer>
+        <span
+          >Physical phantom · Local DCMTK 3.7.1 · Authored failure
+          scenarios</span
+        ><a href="/sources/NOTICE.md">TCIA attribution &amp; data terms</a
+        ><a href="/legacy/">Legacy outbox exercise</a>
+      </footer>
+    </main>
+    <dialog id="new-dialog" aria-labelledby="new-title">
+      <form id="new-form">
+        <div class="dialog-heading">
+          <h2 id="new-title">Transfer the source series</h2>
+          <button
+            type="button"
+            class="close"
+            data-close="new-dialog"
+            aria-label="Close new transfer"
+          >
+            ×
+          </button>
+        </div>
+        <p>
+          12 original phantom instances. Both DICOM endpoints run locally; the
+          selected failure is deliberately introduced.
+        </p>
+        <label
+          >Transfer title<input
+            name="title"
+            maxlength="100"
+            required
+            value="Phantom series / lost response"
+        /></label>
+        <label
+          >Authored scenario<select name="scenario">
+            <option value="lost-response">
+              Suppress one successful C-STORE response
+            </option>
+            <option value="clean">No introduced fault</option>
+            <option value="receiver-offline">
+              Stop receiver for one association
+            </option>
+            <option value="conflicting-pixels">
+              Change one pixel under the same SOP Instance UID
+            </option>
+          </select></label
+        >
+        <label
+          >Target spatial instance<select name="target" id="target"></select
+        ></label>
+        <p class="form-note">
+          The source archive stays unchanged. A conflicting-pixels run pauses
+          for review before you resume with the original object.
+        </p>
+        <p class="form-error" id="new-error" role="alert"></p>
+        <button type="submit" class="primary">Start native transfer</button>
+      </form>
+    </dialog>
+    <dialog id="review-dialog" aria-labelledby="review-title">
+      <form id="review-form">
+        <div class="dialog-heading">
+          <h2 id="review-title">Incident review</h2>
+          <button
+            type="button"
+            class="close"
+            data-close="review-dialog"
+            aria-label="Close incident review"
+          >
+            ×
+          </button>
+        </div>
+        <p id="review-context"></p>
+        <label
+          >Classification<select name="classification">
+            <option value="investigating">Investigating</option>
+            <option value="explained">Explained</option>
+            <option value="resolved">Resolved</option>
+          </select></label
+        >
+        <label
+          >Finding and next action<textarea
+            name="note"
+            maxlength="1200"
+            rows="6"
+            required
+          ></textarea>
+        </label>
+        <p class="form-note" id="review-revision"></p>
+        <p class="form-error" id="review-error" role="alert"></p>
+        <button type="submit" class="primary">Save review</button
+        ><button type="button" id="review-reload">Reload saved note</button>
+      </form>
+    </dialog>
+    <dialog id="source-dialog" aria-labelledby="source-title">
+      <div class="dialog-heading">
+        <h2 id="source-title">Source &amp; interpretation</h2>
+        <button
+          class="close"
+          data-close="source-dialog"
+          aria-label="Close source details"
+        >
+          ×
+        </button>
+      </div>
+      <div id="source-content"></div>
+    </dialog>
+  </body>
+</html>

@@ -1,59 +1,110 @@
 # Parcel Relay
 
-A transactional-outbox workbench with two persistent SQLite databases, injected delivery failures, idempotent consumption, and replay evidence. Python standard library backend; dependency-free browser interface.
+A local DICOM transfer and incident-reconciliation workbench built around a complete, scanner-acquired **12-instance physical phantom series**. DCMTK performs real C-STORE transfers between owned loopback processes. Python and SQLite retain the sender attempts, received objects, duplicate receipts, quarantine decisions and review history.
 
-![Workbench](docs/workbench.png)
+The interface is an image viewer and transfer ledger: select a spatially ordered slice, inspect an actual stored pixel, change display windowing, trace its association, and reconcile the receiver file with the sender acknowledgement. It uses bundled Public Sans and DM Mono on a dark surface.
 
-## Run
+## What it demonstrates
 
-Requires Python 3.10 or newer. From this directory:
+- An actual successful C-STORE response can be suppressed by the authored proxy. The sender retries; the receiver retains both physical files while the application accepts the SOP Instance UID once.
+- A stopped native receiver causes a real connection failure. A new owned receiver accepts the retry.
+- An authored one-pixel change retains the original SOP Instance UID. Native storage succeeds, but the application quarantines the conflicting dataset. An operator can document the cause and resume with the unchanged source object.
+- A controlled process kill occurs after the native receiver writes a file and before the application commits its receipt. Restart reconciles the durable file and safely retransmits the uncertain attempt.
+- Incident notes use a transactional revision check. Concurrent stale edits are rejected without replacing the saved note.
 
-```sh
-python run.py --port 8000
+These are local software experiments using public physical-phantom data. They do not represent hospital integration, patient diagnosis, clinical validation, SQL Server operation, HL7 integration or production availability.
+
+## Run locally
+
+Python 3.13, a C++ compiler, CMake and Ninja are used. The native build is isolated under `.runtime/`; nothing is installed globally by the project.
+
+```powershell
+python -m venv .runtime/venv
+.runtime/venv/Scripts/python.exe -m pip install -r requirements.txt
+.runtime/venv/Scripts/python.exe scripts/bootstrap.py --cmake cmake --ninja ninja
+.runtime/venv/Scripts/python.exe scripts/seed_demo.py --workspace .runtime/demo
+.runtime/venv/Scripts/python.exe -m relay.server --workspace .runtime/demo --port 8921
 ```
 
-Open http://127.0.0.1:8000. Data persists in ignored `data/`; use `--data another-directory` for an independent workspace. No installation or external service required. Node 22+ is only needed for the JavaScript syntax check.
+On Linux, replace `.runtime/venv/Scripts/python.exe` with `.runtime/venv/bin/python`. The Windows build requires an initialized MSVC environment or explicitly supplied `--cc` and `--cxx` compiler paths. See [toolchain provenance](docs/TOOLCHAIN.md) for the exact source release, local LLVM-MinGW build and two-line listener patch.
 
-The selected shipment has three explicit checkpoints: sender commit, receiver commit, and sender acknowledgement. The progress line reflects persisted snapshot state, so a lost acknowledgement leaves the final checkpoint pending. Shipment creation opens in a dialog; keyboard selection retains focus. Transitions respect reduced-motion preferences.
+Open `http://127.0.0.1:8921`. The four seeded runs are genuine local native transfers. Use **New transfer** to create another; **Incident note** records an explanation, and **Resume transfer** retries unresolved instances. **Export receipt** downloads the durable history; **Reconciliation** exposes the actual SQLite query and CSV result.
 
-## Try the failure boundary
+The UI and DICOM endpoints bind to loopback. There are no configurable remote destinations or uploads. Keep `.runtime/` to retain workspaces; a new directory creates an independent workspace.
 
-1. Open **Create shipment** and commit the fictional notebook/pen example.
-2. Choose **Receive, then lose acknowledgement**, then attempt delivery. The receiver has 3 notebooks and 5 pens, but the sender still has one pending event.
-3. Choose **Receive + acknowledge** and retry. The receiver recognizes the same ID, leaves inventory unchanged, and the sender records the acknowledgement.
-4. Repeat delivery, or create another request with **New key**. **Fail before receiver** leaves its inventory unchanged. Export the snapshots and attempt history as JSON.
+## Data and attribution
 
-The same request key and normalized payload return the original shipment and event; different content returns HTTP 409. Item ordering does not change request identity.
+Jackson, Edward F. (2015). *RIDER PHANTOM MRI [Data set].* The Cancer Imaging Archive. [doi:10.7937/k9/tcia.2015.mi4qddhu](https://doi.org/10.7937/k9/tcia.2015.mi4qddhu).
 
-## Guarantees and boundaries
+The selected Siemens Espree **T1 Flip = 20** series contains 12 MR objects, 512 rows × 416 columns, from a EuroSpin gel-tube physical phantom. It is a complete series, not the full collection. Archive filenames are not slice order; the viewer orders by recorded spatial position. Raw MR intensity has no claimed physical or diagnostic unit.
 
-`sender.sqlite3` commits the shipment and outbox row in one `BEGIN IMMEDIATE` transaction. `receiver.sqlite3` commits the unique inbox receipt and all SKU increments in another. Concurrent duplicate attempts serialize at the receiver and produce one inventory effect per retained event ID. Receiver failure rolls back both its receipt and any partial inventory updates.
-
-Delivery is a local method call across separate databases, with explicit fault injection. This is not a broker deployment or an exactly-once transport claim. There is no distributed transaction, background worker, automatic retry, retry backoff, acknowledgement timeout, or ordering guarantee. Additive inventory effects happen to commute; this would not be sufficient for order-sensitive updates.
-
-The lost-ack mode simulates the commit boundary without killing the process. A real crash can leave an attempt marked `started`; manually retrying the event is safe because its ID remains stable. A later failed attempt never clears an acknowledgement already recorded.
-
-Each database snapshot is consistent independently. The combined page/export is not an atomic snapshot across both databases and may briefly show different moments during concurrent writes. The audit verifies event checksums and replays receiver totals. SHA-256 detects accidental corruption, not malicious edits by an administrator. There is no authentication or authorization; the server binds only to loopback.
-
-Bounds: 200 shipments, 64 SKUs, 8 unique items per shipment, quantities 1–1,000, 2,000 attempts, 16 KB request bodies. Records are retained without expiry or deletion. For a backup, stop the server and copy the entire data directory, including any SQLite sidecar files.
-
-## API
-
-| Method | Path                       | Behavior                                                             |
-| ------ | -------------------------- | -------------------------------------------------------------------- |
-| GET    | `/api/state`               | Independent store snapshots, attempts, receiver totals, replay audit |
-| POST   | `/api/shipments`           | `{key, memo, items: [{sku, quantity}]}`; 201 new or 200 replay       |
-| POST   | `/api/events/{id}/deliver` | `{fault: "none"}`; also `before_receive` or `after_receive`          |
-
-Simulated delivery outcomes return HTTP 200 with a descriptive `status`; that does not imply successful acknowledgement. Invalid input is 400, missing event 404, conflicting identity 409. Assets use a fixed allowlist; cross-origin mutations are rejected.
+The exact original ZIP, publisher SOP inventory, per-object MD5/SHA256 and geometry are retained in [sources](sources/manifest.json). The collection uses [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). Windowed PNGs and deliberately modified fault objects are derivatives. See the [full attribution, policy links and downstream terms](sources/NOTICE.md). No TCIA, Intelerad or DCMTK endorsement is implied.
 
 ## Verification
 
-```sh
-python -m unittest discover -s tests -v
-npm run check
+```powershell
+.runtime/venv/Scripts/python.exe -m unittest discover -s tests -v
+.runtime/venv/Scripts/python.exe scripts/qualify.py --workspace .runtime/my-fresh-qualification --output .runtime/my-evidence
 ```
 
-Ten tests cover source/receiver rollback with injected SQL failures, 16 concurrent identical creates, 20 concurrent duplicate deliveries, lost acknowledgements, reversed delivery order, persistence, conflicting IDs, checksum and projection corruption, HTTP lifecycle and request boundaries. CI runs Python 3.11/3.13 on Linux and Windows. Browser verification covers the lost-ack/retry workflow and exported inventory/hash evidence.
+The qualification command requires a fresh directory. It runs the native failure scenarios, cancellation and abrupt process recovery, then retains reports, received-file ZIPs and native logs. It does not target an existing application or receiver. The independent verifier reads the original DICOM bytes without importing the application or pydicom; its scope and invocation are documented in [validation](docs/VALIDATION.md).
 
-`store.py` contains transaction logic, `run.py` the HTTP boundary, and `app.js` the workbench. A useful extension is a separately deployed worker with durable leases, retry schedules, and retention policy; those features are deliberately not claimed here.
+- [Architecture and transaction boundaries](docs/ARCHITECTURE.md)
+- [Operator runbook and limits](docs/RUNBOOK.md)
+- [Validation and retained evidence](docs/VALIDATION.md)
+- [Job source and responsibility mapping](docs/job-source.json)
+- [Conversational interview guide](docs/INTERVIEW.md)
+- [Third-party notices](docs/THIRD_PARTY.md)
+
+The reference role is Intelerad's **System Support Analyst I (830am–5pm ET Wed–Sun) – Bilingual (English/French)**, posted 23 November 2026. Its incident investigation, DICOM knowledge and documentation responsibilities informed the work. This project does not demonstrate bilingual customer support or professional employment.
+
+## Preserved original project
+
+The original two-SQLite-store stationery-shipment outbox demonstration is preserved under [legacy](legacy/README.md), with its source and tests. `/legacy/` exposes it through a namespaced adapter and dark presentation override. It is explicitly labelled as a fictional local exercise; it does not perform the native DICOM transfers shown in the new workbench.
+
+## Screenshots and recording
+
+These are actual local browser captures of the scanner-acquired phantom and native transfer workflow. The reviewer created a new same-UID pixel conflict, inspected the quarantine, recorded a note, reproduced a stale-edit rejection, and resumed the original object to reach 12 accepted UIDs. The [browser session](evidence/browser-session.json), [exact capture manifest](docs/screenshots/manifest.json) and [offline download verification](evidence/browser-offline-verification.json) preserve the evidence and capture chronology. Hosted recording is configured but has not yet run.
+
+![Recovered transfer with all 12 phantom instances accepted](docs/screenshots/recovered-overview.jpg)
+
+![Actual source pixel and native association receipt](docs/screenshots/pixel-inspection.jpg)
+
+<details>
+<summary>All workflow screenshots</summary>
+
+New transfer with an explicitly authored fault:
+
+![New native transfer configuration](docs/screenshots/new-transfer.jpg)
+
+Initial conflict, with one application-quarantined object:
+
+![Native storage succeeded but the pixel conflict was quarantined](docs/screenshots/conflict-overview.jpg)
+
+![Association timing and actual C-STORE response](docs/screenshots/associations.jpg)
+
+![Quarantine evidence for the same-UID pixel conflict](docs/screenshots/quarantine.jpg)
+
+Saved resolution and an earlier genuine stale-note conflict:
+
+![Saved resolved review at revision 2](docs/screenshots/incident-review.jpg)
+
+![Stale review rejected while preserving the draft](docs/screenshots/revision-conflict.jpg)
+
+![Final 12-row SQLite reconciliation](docs/screenshots/reconciliation.jpg)
+
+![Source attribution, complete series and interpretation](docs/screenshots/source.jpg)
+
+Mobile image viewer and internally scrollable association trace:
+
+![Mobile phantom viewer](docs/screenshots/mobile.jpg)
+
+![Mobile recovered-conflict association evidence](docs/screenshots/mobile-evidence.jpg)
+
+Preserved fictional stationery outbox, after lost acknowledgement and duplicate retry:
+
+![Legacy outbox with one applied receipt after retry](docs/screenshots/legacy.jpg)
+
+</details>
+
+Seven desktop captures precede a CSS-only mobile containment correction; five main-app captures follow it, and the legacy capture uses its separate final override. The manifest binds both exact CSS revisions. No native method or previously captured transfer receipt was relabelled.
