@@ -51,11 +51,6 @@
       "sha256": "3f7ec22775aedc6e0b41ace2d472dbb18aab7b9f0c862073162e8a35d6106e05"
     },
     {
-      "path": "docs/INTERVIEW.md",
-      "bytes": 4747,
-      "sha256": "e838323c7467cfd442cf2372bb27bcab286b2a2f3d43734706a15e12ce2d98ec"
-    },
-    {
       "path": "docs/RUNBOOK.md",
       "bytes": 3180,
       "sha256": "889d33034c55830d6958b4f09c1a5f6d3a9fe4ea6a6bee8437ba50b1bbc30d77"
@@ -74,11 +69,6 @@
       "path": "docs/VALIDATION.md",
       "bytes": 7153,
       "sha256": "80426617cc55e4cbb95388cb3b7042f80bdd29988c59d539315e6edfea4eb710"
-    },
-    {
-      "path": "docs/job-source.json",
-      "bytes": 1898,
-      "sha256": "476080be43da272e0344e3559bf8c172cbbe8e80a1078573fd1954945ff70ffd"
     },
     {
       "path": "docs/screenshots/associations.jpg",

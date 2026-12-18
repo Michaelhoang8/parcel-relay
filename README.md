@@ -38,7 +38,7 @@ Jackson, Edward F. (2015). *RIDER PHANTOM MRI [Data set].* The Cancer Imaging Ar
 
 The selected Siemens Espree **T1 Flip = 20** series contains 12 MR objects, 512 rows × 416 columns, from a EuroSpin gel-tube physical phantom. It is a complete series, not the full collection. Archive filenames are not slice order; the viewer orders by recorded spatial position. Raw MR intensity has no claimed physical or diagnostic unit.
 
-The exact original ZIP, publisher SOP inventory, per-object MD5/SHA256 and geometry are retained in [sources](sources/manifest.json). The collection uses [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). Windowed PNGs and deliberately modified fault objects are derivatives. See the [full attribution, policy links and downstream terms](sources/NOTICE.md). No TCIA, Intelerad or DCMTK endorsement is implied.
+The exact original ZIP, publisher SOP inventory, per-object MD5/SHA256 and geometry are retained in [sources](sources/manifest.json). The collection uses [CC BY 3.0 Unported](https://creativecommons.org/licenses/by/3.0/). Windowed PNGs and deliberately modified fault objects are derivatives. See the [full attribution, policy links and downstream terms](sources/NOTICE.md).
 
 ## Verification
 
@@ -54,11 +54,7 @@ The qualification command requires a fresh directory. It runs the native failure
 - [Architecture and transaction boundaries](docs/ARCHITECTURE.md)
 - [Operator runbook and limits](docs/RUNBOOK.md)
 - [Validation and retained evidence](docs/VALIDATION.md)
-- [Job source and responsibility mapping](docs/job-source.json)
-- [Conversational interview guide](docs/INTERVIEW.md)
 - [Third-party notices](docs/THIRD_PARTY.md)
-
-The reference role is Intelerad's **System Support Analyst I (830am–5pm ET Wed–Sun) – Bilingual (English/French)**, posted 23 November 2026. Its incident investigation, DICOM knowledge and documentation responsibilities informed the work. This project does not demonstrate bilingual customer support or professional employment.
 
 ## Preserved original project
 
