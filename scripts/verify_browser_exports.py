@@ -1,4 +1,4 @@
-"""Offline replay of actual CUA downloads and exact retained receiver ZIPs."""
+"""Offline replay of actual browser downloads and exact retained receiver ZIPs."""
 
 import argparse
 import csv
@@ -111,7 +111,7 @@ def verify(folder):
             "stored_value": 599,
             "little_endian": "57 02",
         },
-        "scope": "Replays exact retained CUA JSON/CSV downloads and receiver ZIPs using the independent stdlib parser. Checks 12 historical and 13 final physical files; they are two snapshots of one run. No live SQLite, native process or browser access by this offline verifier. The separately retained browser-independent.json records the original read-only live SQLite comparison.",
+        "scope": "Replays exact retained browser JSON/CSV downloads and receiver ZIPs using the independent stdlib parser. Checks 12 historical and 13 final physical files; they are two snapshots of one run. No live SQLite, native process or browser access by this offline verifier. The separately retained browser-independent.json records the original read-only live SQLite comparison.",
     }
 
 

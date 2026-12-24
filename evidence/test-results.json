@@ -26,7 +26,7 @@
       "legacy/tests/test_store.py": "3b583b821368978ab4862197719d81ea3ccdf969383bf93bee2d54b39dab4ea3"
     }
   },
-  "browser": "Local CUA belongs to parent reviewer; hosted Playwright configuration is not a completed hosted run.",
+  "browser": "Local browser is done separately; hosted Playwright configuration is not a completed hosted run.",
   "oracle_followup": {
     "change": "CLI reads the export once for both parsing and hashing; qualification report binds both independent verifier source files. No application/native method change.",
     "command": "python -m unittest discover -s tests -p test_oracle.py -v",

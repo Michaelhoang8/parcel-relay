@@ -9,7 +9,7 @@ import sys
 import threading
 
 if os.environ.get("CI") != "true":
-    raise SystemExit("Browser automation is hosted-CI-only; local QA uses CUA.")
+    raise SystemExit("Browser automation is hosted-CI-only; local QA uses a browser.")
 
 from playwright.sync_api import sync_playwright, expect
 

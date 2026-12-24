@@ -280,5 +280,5 @@
     "stored_value": 599,
     "little_endian": "57 02"
   },
-  "scope": "Actual CUA exports independently checked against exact source and native receiver bytes. Only final delivery rows checked against live read-only SQLite; the earlier conflict snapshot is historical."
+  "scope": "Actual browser exports independently checked against exact source and native receiver bytes. Only final delivery rows checked against live read-only SQLite; the earlier conflict snapshot is historical."
 }

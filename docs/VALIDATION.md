@@ -44,7 +44,7 @@ The 10 original tests under `legacy/tests` also passed and remain separate from 
 
 ## Browser and CI
 
-The parent reviewer executed the local browser workflow through the actual UI. Run `db484bee39aa4e1abedbf1ab9b98cf62` initially retained 11 accepted objects and one same-UID pixel conflict. A genuine concurrent review save produced a 409 without losing the stale draft. After the operator saved the resolution and resumed, the same run retained 12 accepted/acknowledged UIDs, 13 physical receipts and two review revisions.
+The reviewer executed the local browser workflow through the actual UI. Run `db484bee39aa4e1abedbf1ab9b98cf62` initially retained 11 accepted objects and one same-UID pixel conflict. A genuine concurrent review save produced a 409 without losing the stale draft. After the operator saved the resolution and resumed, the same run retained 12 accepted/acknowledged UIDs, 13 physical receipts and two review revisions.
 
 [The original browser check](../evidence/browser-independent.json) compared the final 12 delivery rows with read-only live SQLite and the native downloaded CSV. [The durable offline verifier](../scripts/verify_browser_exports.py) independently replays both exact JSON downloads and retained receiver ZIPs without requiring the original workspace: 12 historical plus 13 final physical checks, not 25 independent sources. It checks the exact CSV, history continuity and raw source pixel at row 256, column 208: value 599, little-endian bytes `57 02`. The [offline result](../evidence/browser-offline-verification.json) binds all five retained download/archive files and the verifier source.
 
