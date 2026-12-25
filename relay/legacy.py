@@ -40,11 +40,11 @@ class Legacy:
                 'href="/style.css"', 'href="/legacy/style.css"'
             ).replace('src="/app.js"', 'src="/legacy/app.js"')
             text = text.replace(
-                "</head>", '<link rel="stylesheet" href="/legacy/dark.css" /></head>'
+                "</head>", '<link rel="stylesheet" href="/legacy/theme.css" /></head>'
             )
             text = text.replace(
                 "<body>",
-                '<body><div class="legacy-banner"><a href="/">DICOM workbench</a><span>Preserved legacy exercise · fictional stationery shipments · no native network transfer</span></div>',
+                '<body><div class="legacy-banner"><a href="/">Back to the scan</a><span>The first version, with made-up parcels</span></div>',
             )
             return text.encode(), "text/html"
         if path == "/legacy/app.js":
@@ -53,6 +53,6 @@ class Legacy:
             ), "text/javascript"
         if path == "/legacy/style.css":
             return (ROOT / "legacy" / "style.css").read_bytes(), "text/css"
-        if path == "/legacy/dark.css":
-            return (ROOT / "web" / "legacy-dark.css").read_bytes(), "text/css"
+        if path == "/legacy/theme.css":
+            return (ROOT / "web" / "legacy-theme.css").read_bytes(), "text/css"
         return None

@@ -18,6 +18,10 @@ from .contract import Conflict, Rejected, canonical, decode
 from .service import Service
 from .source import ROOT
 
+SAME_ORIGIN = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+# The light box page is one closed file: its own script, fonts and pictures, and no way to talk to anything.
+ONE_FILE = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; frame-ancestors 'none'"
+
 
 class Server(ThreadingHTTPServer):
     daemon_threads = True
@@ -78,7 +82,7 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
-    def reply(self, status, value, mime="application/json", filename=None):
+    def reply(self, status, value, mime="application/json", filename=None, policy=SAME_ORIGIN):
         body = value if isinstance(value, bytes) else canonical(value)
         self.send_response(status)
         self.send_header(
@@ -95,7 +99,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header(
             "Content-Security-Policy",
-            "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+            policy,
         )
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("Connection", "close")
@@ -253,10 +257,12 @@ class Handler(BaseHTTPRequestHandler):
                         "chevron.svg": "image/svg+xml",
                     }[filename]
                     return self.reply(200, (ROOT / "web" / filename).read_bytes(), mime)
-                if path in ("/fonts/PublicSans.ttf", "/fonts/DMMono-Regular.ttf"):
-                    return self.reply(
-                        200, (ROOT / "web" / path.lstrip("/")).read_bytes(), "font/ttf"
-                    )
+                if path in ("/fonts/Grandstander.woff2", "/fonts/Figtree.woff2"):
+                    font = ROOT / "films/page" / path.rsplit("/", 1)[1]
+                    return self.reply(200, font.read_bytes(), "font/woff2")
+                if path == "/films/":
+                    page = (ROOT / "films/index.html").read_bytes()
+                    return self.reply(200, page, "text/html", policy=ONE_FILE)
                 return self.reply(404, {"error": "Not found"})
             if self.command != "POST":
                 return self.reply(405, {"error": "Method not allowed"})

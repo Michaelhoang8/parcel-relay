@@ -26,10 +26,10 @@ def main():
     service = Service(args.workspace)
     try:
         for scenario, title in (
-            ("clean", "Phantom series / baseline"),
-            ("receiver-offline", "Receiver interruption / recovered"),
-            ("conflicting-pixels", "Same UID / pixel conflict"),
-            ("lost-response", "Lost response / duplicate receipt"),
+            ("clean", "Everything works"),
+            ("receiver-offline", "The other end was off"),
+            ("conflicting-pixels", "A changed picture, same ID"),
+            ("lost-response", "A lost “got it”"),
         ):
             ident, _ = service.create(
                 "demo-" + scenario, {"title": title, "scenario": scenario, "target": 4}

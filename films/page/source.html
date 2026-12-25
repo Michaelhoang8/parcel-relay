@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did all 12 pictures make it?</title>
+<style>
+@font-face{font-family:Show;src:url(data:font/woff2;base64,@@SHOW@@) format("woff2");font-weight:100 900}
+@font-face{font-family:Text;src:url(data:font/woff2;base64,@@TEXT@@) format("woff2");font-weight:300 900}
+:root{--wall:#93c3e6;--ink:#0f2c47;--steel:#c9d6df;--tape:#f6b78e;--red:#c92f1f;--green:#14713f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);font:500 1.12rem/1.42 Text,sans-serif}
+h1,h2{font-family:Show,sans-serif;font-weight:800;margin:0;line-height:1;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.6vw,5.9rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.4rem,2.2vw,1.9rem);line-height:1.1}
+p{margin:0;max-width:64ch}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.in{max-width:1400px;margin:auto;padding:0 clamp(14px,3.6vw,48px)}
+header{padding-top:clamp(24px,4vw,50px)!important;display:grid;gap:14px}
+header p{font-size:1.28rem}
+.room{display:grid;grid-template-columns:minmax(300px,390px) minmax(0,1fr);gap:clamp(22px,3vw,44px);padding-top:30px;align-items:start}
+.ask{display:grid;gap:8px}
+.ask b{font-weight:750}
+.left{display:grid;gap:20px}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:0;background:#fff;border-radius:22px;padding:8px 16px;font-weight:650}
+.pick button[aria-pressed=true]{background:var(--ink);color:#fff}
+.box{background:var(--steel);border-radius:14px;padding:clamp(10px,1.4vw,20px);box-shadow:0 8px 0 #6f9dbe}
+.light{background:#fff;border-radius:4px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,20px);padding:clamp(14px,2vw,26px) clamp(8px,1.6vw,22px);box-shadow:inset 0 0 46px #cfeaff}
+.slot{position:relative;aspect-ratio:1;border:2px dashed #b9cfdf;border-radius:5px;display:grid;place-items:center;font:800 1.6rem Show,sans-serif;color:#8fabc0}
+.film{position:absolute;inset:-2px;border:0;padding:0;background:#000;border-radius:5px;overflow:visible}
+.film img{display:block;width:100%;height:100%;border-radius:5px}
+.film::before{content:"";position:absolute;left:50%;top:-9px;width:34%;height:15px;margin-left:-17%;background:#8499a8;border-radius:3px}
+.film i{position:absolute;left:8px;top:9px;font:750 1.05rem Text,sans-serif;color:#fff}
+.film.flipped img{transform:scaleX(-1)}
+.film.second{z-index:2;transform:translate(11%,9%) rotate(5deg)}
+.film .tape{position:absolute;left:-6%;right:-6%;bottom:14%;background:var(--tape);color:#3a1c06;font:750 1rem/1.15 Text,sans-serif;padding:6px 4px;border-radius:14px;transform:rotate(-7deg)}
+.slot.gone{border:3px solid var(--red);color:var(--red)}
+.slot.gone::after{content:"missing";position:absolute;bottom:8%;font:750 1.02rem Text,sans-serif}
+.new{animation:hang .34s ease-out}
+@keyframes hang{from{transform:translateY(-34px);opacity:0}}
+.say{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;margin-top:16px;min-height:62px}
+.say p{font:700 clamp(1.15rem,1.9vw,1.55rem)/1.25 Show,sans-serif;max-width:none}
+.say p.hidden,.say p.told{color:#8c1509}.say p.right{color:#07502a}
+.say button{border:0;background:var(--ink);color:#fff;border-radius:22px;padding:10px 20px;font-weight:700}
+.tray{display:flex;gap:16px;align-items:center;background:var(--tape);border-radius:12px;padding:12px 16px;margin-top:14px}
+.tray .slot{width:104px;flex:none;border:0}
+.score{padding-top:44px}
+.score ul{list-style:none;margin:16px 0 14px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.score button{width:100%;height:100%;border:0;background:#fff;border-radius:12px;padding:14px 14px 16px;text-align:left;display:grid;gap:8px;align-content:start}
+.score b{font-weight:750;line-height:1.2}
+.score span{font-weight:700;line-height:1.2;display:grid;grid-template-columns:26px 1fr;gap:8px;align-items:start}
+.score svg{width:26px;height:26px}
+.score .right span{color:var(--green)}.score .told span{color:#8a4300}.score .hidden span{color:var(--red)}
+.score button[aria-current=true]{box-shadow:0 0 0 4px var(--ink)}
+#sum{font-size:1.22rem;font-weight:650}
+.after{padding-top:44px;padding-bottom:60px;display:grid;grid-template-columns:1fr 1fr;gap:26px 54px;align-items:start}
+.after>div{display:grid;gap:12px}
+summary{cursor:pointer;font-weight:800}
+.after ul{padding-left:21px;margin:9px 0 0;display:grid;gap:7px}
+a{color:var(--ink)}
+dialog{border:0;border-radius:14px;padding:20px;background:var(--steel);color:var(--ink);width:min(720px,94vw)}
+dialog::backdrop{background:#0f2c47d0}
+dialog>div{background:#fff;padding:18px;border-radius:5px}
+dialog img{display:block;width:100%;border-radius:5px;background:#000}
+dialog .flipped{transform:scaleX(-1)}
+dialog label{display:grid;gap:4px;font-weight:700;margin:14px 0 6px}
+dialog input{width:100%;accent-color:var(--ink)}
+dialog button{border:0;background:var(--ink);color:#fff;border-radius:22px;padding:9px 20px;font-weight:700;margin-top:8px}
+[hidden]{display:none!important}
+@media(max-width:1060px){.room,.after{grid-template-columns:minmax(0,1fr)}.score ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.light{grid-template-columns:repeat(3,minmax(0,1fr))}.score ul{grid-template-columns:repeat(2,minmax(0,1fr))}.film .tape{font-size:.94rem;left:-9%;right:-9%}.slot.gone::after{font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){.new{animation:none}}
+</style>
+<header class="in"><h1>Did all 12 pictures make it?</h1>
+<p>A scanner takes 12 pictures and sends them across the hospital. Break something on the way, set the rules, and see what the doctor ends up looking at.</p></header>
+<main class="in">
+<div class="room"><section class="left" id="left"></section>
+<section><div class="box"><div class="light" id="light"></div></div>
+<div class="say"><p id="say" aria-live="polite"></p><button id="again">Play it again</button></div>
+<div class="tray" id="tray" hidden></div></section></div>
+<section class="score"><h2>Your rules against every problem</h2><ul id="score"></ul><p id="sum"></p></section>
+<section class="after"><div><h2>The dangerous one is quiet</h2><p>A missing picture is bad. A missing picture nobody notices is worse, because the scan still looks finished. Good rules don’t fix every problem. They make sure a problem can’t hide.</p>
+<p>Checking the list at the end sounds like it should catch everything. It only checks ID numbers, so a wrong picture with the right number walks straight past it.</p></div>
+<div><details open><summary>Good to know</summary><ul>
+<li>All 96 mixes were really sent. One program sent the pictures, another saved them, and this page plays back what happened.</li>
+<li>They talk in DICOM, the language scanners and hospital computers use. The list check at the end is part of it, called storage commitment.</li>
+<li>The pictures are from a real MRI scanner. There’s no patient: it’s a bundle of gel tubes used to test the machine.</li>
+<li>To tell which picture is which, the recording compares the picture itself, not its number.</li></ul></details>
+<p>Pictures: Jackson, Edward F. (2015), <a href="https://doi.org/10.7937/k9/tcia.2015.mi4qddhu">RIDER Phantom MRI</a>, The Cancer Imaging Archive, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Cropped and shrunk here.</p></div></section>
+</main>
+<dialog id="big"><div><img id="bigfilm" alt=""><label>Brightness<input id="bright" type="range" min="50" max="400" value="100"></label></div><button id="shut">Close</button></dialog>
+<script>
+const RUNS=@@DATA@@;
+const FILMS=@@FILMS@@;
+@@CODE@@
+</script>
+</html>

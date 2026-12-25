@@ -20,23 +20,35 @@ const state = {
   listKey: "",
   pendingSubmission: null,
 };
+const where = (item) => {
+  const mm = Number(item.position_mm[2]);
+  return `${Math.abs(mm)} mm ${mm < 0 ? "below" : "above"} the middle`;
+};
+const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const labels = {
-  queued: "Queued",
-  running: "Transferring",
-  completed: "Completed",
-  needs_review: "Review required",
-  interrupted: "Interrupted",
-  cancelled: "Cancelled",
-  acknowledged: "Acknowledged",
-  unknown: "Outcome unknown",
-  failed: "Association failed",
-  quarantined: "Quarantined",
+  queued: "Waiting",
+  running: "Sending",
+  completed: "All here",
+  needs_review: "Needs a person",
+  interrupted: "Got cut off",
+  cancelled: "Stopped",
+  acknowledged: "Heard back",
+  unknown: "Never heard back",
+  failed: "Couldn’t connect",
+  quarantined: "Set aside",
+};
+const FAULTS = {
+  clean: "none",
+  none: "none",
+  "lost-response": "the reply got lost",
+  "receiver-offline": "the other end was off",
+  "conflicting-pixels": "the picture was changed",
 };
 const scenarioLabels = {
-  clean: "No introduced fault",
-  "lost-response": "Successful response suppressed",
-  "receiver-offline": "Receiver stopped for one attempt",
-  "conflicting-pixels": "Authored same-UID pixel conflict",
+  clean: "Nothing went wrong",
+  "lost-response": "The reply got lost",
+  "receiver-offline": "The other end was off for a moment",
+  "conflicting-pixels": "A changed picture with the same ID",
 };
 
 async function request(url, body) {
@@ -72,34 +84,34 @@ function renderSource() {
   $("#filmstrip").innerHTML = items
     .map(
       (item) =>
-        `<button data-slice="${item.instance_number}" aria-label="Source instance ${item.instance_number}, z ${escapeHTML(item.position_mm[2])} millimetres" aria-pressed="${item.instance_number === state.slice}"><img src="/api/images/${item.instance_number}.png?thumbnail=1" alt="" /><span>${item.instance_number}</span></button>`,
+        `<button data-slice="${item.instance_number}" aria-label="Picture ${item.instance_number}, ${where(item)}" aria-pressed="${item.instance_number === state.slice}"><img src="/api/images/${item.instance_number}.png?thumbnail=1" alt="" /><span>${item.instance_number}</span></button>`,
     )
     .join("");
   $("#target").innerHTML = items
     .map(
       (item) =>
-        `<option value="${item.instance_number}" ${item.instance_number === 4 ? "selected" : ""}>${item.instance_number} — z ${escapeHTML(item.position_mm[2])} mm</option>`,
+        `<option value="${item.instance_number}" ${item.instance_number === 4 ? "selected" : ""}>Picture ${item.instance_number}</option>`,
     )
     .join("");
   $("#source-content").innerHTML =
-    `<p>Scanner-acquired EuroSpin gel-tube physical phantom. Archive “Patient” fields identify a phantom acquisition; this work makes no patient or clinical inference.</p>
-    <dl class="source-grid"><dt>Collection</dt><dd>RIDER PHANTOM MRI</dd><dt>Selected series</dt><dd>T1 Flip = 20 · Siemens Espree · 31 August 2008</dd><dt>Complete set</dt><dd>12 / 12 publisher SOP Instance UIDs<br />5,952,656 original DICOM bytes</dd><dt>Pixel profile</dt><dd>512 rows × 416 columns · unsigned 16-bit storage / 12 stored bits<br />0.7421875 mm pixel spacing · 5 mm slice spacing</dd><dt>Ordering</dt><dd>Image position: z −27.5 to 27.5 mm. Archive filenames are not spatially ordered.</dd><dt>Transfer syntax</dt><dd>Explicit VR Little Endian<br /><code>1.2.840.10008.1.2.1</code></dd><dt>Series UID</dt><dd><code>${escapeHTML(m.series_instance_uid)}</code></dd><dt>Source ZIP SHA256</dt><dd class="source-hash">${m.archive.sha256}</dd></dl>
-    <h3>Receipt boundaries</h3><p>DCMTK sends and receives the objects. A native C-STORE response is separate from application acceptance. Received file metadata may be reserialized; canonical dataset content and Pixel Data are compared with the pinned source. Valid duplicates remain physical receipts; changed content under an existing UID is quarantined.</p>
-    <h3>Attribution &amp; licence</h3><p>${escapeHTML(m.citation)}<br /><a href="${escapeHTML(m.doi)}" target="_blank" rel="noreferrer">Dataset DOI</a> · <a href="${escapeHTML(m.collection_url)}" target="_blank" rel="noreferrer">TCIA collection</a></p><p>Creative Commons Attribution 3.0 Unported. Windowed PNGs are derived previews. Authored fault objects are explicitly marked. No publisher endorsement.</p><p><a href="/sources/NOTICE.md">Full attribution and downstream data terms</a></p>`;
+    `<p>There’s no patient. It’s a bundle of gel tubes that people put in an MRI scanner to check that it works.</p>
+    <dl class="source-grid"><dt>Collection</dt><dd>RIDER PHANTOM MRI</dd><dt>Scanner</dt><dd>Siemens Espree, August 31, 2008 (T1, flip angle 20)</dd><dt>Size</dt><dd>12 pictures, 512 by 416 dots each, one every 5 mm</dd><dt>Order</dt><dd>Sorted by where they sit in the scanner. The file names are in a different order.</dd><dt>Series ID</dt><dd><code>${escapeHTML(m.series_instance_uid)}</code></dd><dt>File fingerprint</dt><dd class="source-hash">${m.archive.sha256}</dd></dl>
+    <h3>How it decides</h3><p>A reply only means a file landed. The app then compares the picture itself with the original. An exact copy is kept on the side. A different picture with the same ID is set aside for a person.</p>
+    <h3>Credit</h3><p>${escapeHTML(m.citation)}<br /><a href="${escapeHTML(m.doi)}" target="_blank" rel="noreferrer">The dataset</a>, <a href="${escapeHTML(m.collection_url)}" target="_blank" rel="noreferrer">TCIA collection</a></p><p>Creative Commons Attribution 3.0. The previews and the changed pictures were made here. The publisher hasn’t endorsed this.</p><p><a href="/sources/NOTICE.md">Full credit and terms</a></p>`;
   renderSlice(true);
 }
 
 function renderSlice(resetWindow = false) {
   const item = selectedItem();
   if (!item) return;
-  $("#slice-heading").textContent = `${state.slice} / 12`;
-  $("#position").textContent = `z ${item.position_mm[2]} mm`;
+  $("#slice-heading").textContent = `${state.slice} of 12`;
+  $("#position").textContent = where(item);
   $("#selected-uid").textContent = item.sop_instance_uid;
   if (resetWindow) {
     $("#center").value = item.window_center;
     $("#width").value = item.window_width;
     $("#pixel-readout").textContent =
-      "Select a pixel to inspect its stored value.";
+      "Click anywhere to see the number stored there.";
   }
   imageWindow();
   for (const element of document.querySelectorAll("[data-slice]"))
@@ -116,7 +128,7 @@ function imageWindow() {
   $("#width-value").textContent = $("#width").value;
   const image = $("#phantom");
   image.src = `/api/images/${state.slice}.png?center=${$("#center").value}&width=${$("#width").value}`;
-  image.alt = `Scanner-acquired physical gel-tube phantom, source instance ${state.slice}`;
+  image.alt = `Gel tubes in an MRI scanner, picture ${state.slice}`;
 }
 
 function renderLedger() {
@@ -125,25 +137,25 @@ function renderLedger() {
   $("#instance-ledger").innerHTML = state.source.items
     .map((item) => {
       const row = rows.find((r) => r.ordinal === item.instance_number);
-      let text = "Not transferred",
+      let text = "Not sent",
         cls = "";
       if (row?.accepted_file) {
-        text = row.acknowledged ? "Accepted + ACK" : "Accepted · ACK unknown";
+        text = row.acknowledged ? "Safe" : "Safe, but no reply";
         cls = "accepted";
       } else if (row?.quarantined) {
-        text = "Quarantined";
+        text = "Set aside";
         cls = "quarantined";
-      } else if (row?.attempts) text = "Awaiting receipt";
-      if (row?.duplicates) text += ` · ${row.duplicates} duplicate`;
-      return `<button class="instance-row" data-slice="${item.instance_number}" aria-label="Slice ${item.instance_number}, z ${escapeHTML(item.position_mm[2])} millimetres, ${escapeHTML(text)}" aria-pressed="${item.instance_number === state.slice}"><span class="ordinal">${String(item.instance_number).padStart(2, "0")}<span>${escapeHTML(item.position_mm[2])}</span></span><span class="receipt ${cls}">${escapeHTML(text)}</span></button>`;
+      } else if (row?.attempts) text = "On its way";
+      if (row?.duplicates) text += `, sent twice`;
+      return `<button class="instance-row" data-slice="${item.instance_number}" aria-label="Picture ${item.instance_number}, ${escapeHTML(text)}" aria-pressed="${item.instance_number === state.slice}"><span class="ordinal">${item.instance_number}</span><span class="receipt ${cls}">${escapeHTML(text)}</span></button>`;
     })
     .join("");
   $("#accepted-count").textContent =
-    `${rows.filter((row) => row.accepted_file).length} / 12 accepted`;
+    `${rows.filter((row) => row.accepted_file).length} of 12 safe`;
   const current = rows.find((row) => row.ordinal === state.slice);
   $("#selected-fact").textContent = current
-    ? `${current.attempts} native association attempt${current.attempts === 1 ? "" : "s"} · ${current.duplicates} valid duplicate${current.duplicates === 1 ? "" : "s"} · ${current.quarantined} quarantined object${current.quarantined === 1 ? "" : "s"}`
-    : "Original source object; no transfer receipt selected.";
+    ? `${plural(current.attempts, "try", "tries")}, ${plural(current.duplicates, "extra copy", "extra copies")}, ${current.quarantined} set aside`
+    : "Not sent yet.";
 }
 
 function renderRun() {
@@ -159,7 +171,7 @@ function renderRun() {
     (row) => row.acknowledged,
   ).length;
   $("#run-summary").textContent =
-    `${accepted} / 12 accepted · ${acknowledged} / 12 acknowledged · ${state.run.receipts.length} physical receipts`;
+    `${accepted} of 12 safe, ${acknowledged} replies, ${state.run.receipts.length} files arrived`;
   $("#resume").hidden =
     !["needs_review", "interrupted"].includes(run.state) ||
     Boolean(run.cancel_requested);
@@ -182,7 +194,7 @@ function traceMarkup(trace) {
     .filter((entry) => entry.kind || entry.pdu_type !== 4)
     .map((entry) => {
       if (entry.kind)
-        return `<div class="trace-item rsp ${entry.forwarded ? "" : "drop"}">C-STORE-RSP<span>Status 0x${Number(entry.status).toString(16).padStart(4, "0")}</span><span>${entry.forwarded ? "Forwarded to SCU" : "Suppressed by fixture"}</span><span>${entry.elapsed_ms} ms</span></div>`;
+        return `<div class="trace-item rsp ${entry.forwarded ? "" : "drop"}">C-STORE-RSP<span>Status 0x${Number(entry.status).toString(16).padStart(4, "0")}</span><span>${entry.forwarded ? "Passed on" : "Lost on purpose"}</span><span>${entry.elapsed_ms} ms</span></div>`;
       const names = {
         1: "A-ASSOCIATE-RQ",
         2: "A-ASSOCIATE-AC",
@@ -191,7 +203,7 @@ function traceMarkup(trace) {
         6: "A-RELEASE-RP",
         7: "A-ABORT",
       };
-      return `<div class="trace-item">${names[entry.pdu_type] || "P-DATA"}<span>${entry.direction === "sender-to-receiver" ? "SCU → SCP" : "SCP → SCU"}</span><span>${entry.elapsed_ms} ms</span></div>`;
+      return `<div class="trace-item">${names[entry.pdu_type] || "P-DATA"}<span>${entry.direction === "sender-to-receiver" ? "to the hospital" : "back to the scanner"}</span><span>${entry.elapsed_ms} ms</span></div>`;
     })
     .join("");
 }
@@ -200,12 +212,12 @@ function renderDetails() {
   const content = $("#detail-content");
   if (!state.run) {
     content.innerHTML =
-      '<p class="empty">Start a native transfer to inspect receiver files and association receipts.</p>';
+      '<p class="empty">Send the pictures to see what happens to each one.</p>';
     return;
   }
   if (state.tab === "associations") {
     $("#detail-hint").textContent =
-      `Spatial instance ${state.slice} · actual observed DICOM PDUs`;
+      `Picture ${state.slice}, and every message that was sent`;
     const attempts = state.run.attempts.filter(
       (attempt) => attempt.uid === uid(),
     );
@@ -213,14 +225,14 @@ function renderDetails() {
       ? attempts
           .map((attempt) => {
             const result = attempt.result;
-            return `<article class="attempt"><div class="attempt-title"><strong>Attempt ${attempt.ordinal}</strong><span>${escapeHTML(labels[attempt.state] || attempt.state)}</span><code>${escapeHTML(attempt.started.slice(11, 23))} UTC</code></div><div><div class="attempt-summary"><span>Native exit <strong>${result ? result.returncode : "pending"}</strong></span><span>C-STORE response <strong>${result?.response_observed ? "observed" : "not observed"}</strong></span><span>Forwarded <strong>${result?.response_forwarded ? "yes" : "no"}</strong></span><span>Fixture <strong>${escapeHTML(attempt.fault)}</strong></span></div>${result ? `<div class="trace">${traceMarkup(result.trace)}</div><details><summary>Complete bounded PDU trace and process receipt</summary><pre>${escapeHTML(JSON.stringify(result, null, 2))}</pre></details>` : '<p class="empty">Native association in progress.</p>'}</div></article>`;
+            return `<article class="attempt"><div class="attempt-title"><strong>Try ${attempt.ordinal}</strong><span>${escapeHTML(labels[attempt.state] || attempt.state)}</span><code>${escapeHTML(attempt.started.slice(11, 23))} UTC</code></div><div><div class="attempt-summary"><span>Hospital replied <strong>${result?.response_observed ? "yes" : "no"}</strong></span><span>Scanner heard it <strong>${result?.response_forwarded ? "yes" : "no"}</strong></span><span>Problem <strong>${escapeHTML(FAULTS[attempt.fault] || attempt.fault)}</strong></span></div>${result ? `<div class="trace">${traceMarkup(result.trace)}</div><details><summary>The full record</summary><pre>${escapeHTML(JSON.stringify(result, null, 2))}</pre></details>` : '<p class="empty">Sending now.</p>'}</div></article>`;
           })
           .join("")
-      : '<p class="empty">This instance has no association attempt yet.</p>';
+      : '<p class="empty">This one hasn’t been sent.</p>';
   } else if (state.tab === "reconciliation") {
     $("#detail-hint").textContent =
-      "Actual SQLite projection · source UID / received file / sender ACK";
-    content.innerHTML = `<p class="image-caption">Accepted objects are unique by SOP Instance UID. Physical duplicates are retained separately. <a href="/api/runs/${state.run.run.id}/reconciliation.csv" download>Download query result CSV</a></p><div class="table-scroll"><table><thead><tr><th>Slice</th><th>Native attempts</th><th>Application receipt</th><th>Sender ACK</th><th>Duplicate files</th><th>Quarantined</th></tr></thead><tbody>${state.run.reconciliation.map((row) => `<tr><td>${row.ordinal}</td><td class="mono">${row.attempts}</td><td>${row.accepted_file ? "Accepted" : "Missing"}</td><td>${row.acknowledged ? "Confirmed" : "Unconfirmed"}</td><td class="mono">${row.duplicates}</td><td class="mono">${row.quarantined}</td></tr>`).join("")}</tbody></table></div><details><summary>Reconciliation SQL</summary><pre>SELECT d.ordinal, d.uid, d.acknowledged, d.accepted_file,
+      "What the database says";
+    content.innerHTML = `<p class="image-caption">Each ID counts once. Extra copies are kept on the side. <a href="/api/runs/${state.run.run.id}/reconciliation.csv" download>Download this table</a></p><div class="table-scroll"><table><thead><tr><th>Picture</th><th>Tries</th><th>Arrived</th><th>Scanner heard back</th><th>Extra copies</th><th>Set aside</th></tr></thead><tbody>${state.run.reconciliation.map((row) => `<tr><td>${row.ordinal}</td><td class="mono">${row.attempts}</td><td>${row.accepted_file ? "Yes" : "Missing"}</td><td>${row.acknowledged ? "Yes" : "No"}</td><td class="mono">${row.duplicates}</td><td class="mono">${row.quarantined}</td></tr>`).join("")}</tbody></table></div><details><summary>The query behind it</summary><pre>SELECT d.ordinal, d.uid, d.acknowledged, d.accepted_file,
   (SELECT count(*) FROM attempts a
    WHERE a.run_id = d.run_id AND a.uid = d.uid) AS attempts,
   (SELECT count(*) FROM receipts r
@@ -232,7 +244,7 @@ function renderDetails() {
 FROM deliveries d WHERE d.run_id = ? ORDER BY d.ordinal;</pre></details>`;
   } else {
     $("#detail-hint").textContent =
-      "Received objects excluded from the accepted UID projection";
+      "Pictures that didn’t match what was already there";
     const rows = state.run.receipts.filter(
       (receipt) => receipt.classification === "quarantined",
     );
@@ -240,10 +252,10 @@ FROM deliveries d WHERE d.run_id = ? ORDER BY d.ordinal;</pre></details>`;
       ? rows
           .map(
             (receipt) =>
-              `<article class="quarantine-item"><div><h3>Content conflict</h3><p>Native receipt retained</p></div><div><p>${escapeHTML(receipt.detail.reason)}</p><code>SOP UID ${escapeHTML(receipt.uid)}</code><code>Received pixel SHA256 ${escapeHTML(receipt.detail.pixel_data_sha256 || "unavailable")}</code><code>Received file ${escapeHTML(receipt.file)}</code><p>No accepted object is overwritten. Resume sends the unchanged source object.</p></div></article>`,
+              `<article class="quarantine-item"><div><h3>Not the same picture</h3><p>Kept for you to look at</p></div><div><p>${escapeHTML(receipt.detail.reason)}</p><code>ID ${escapeHTML(receipt.uid)}</code><code>Picture fingerprint ${escapeHTML(receipt.detail.pixel_data_sha256 || "unavailable")}</code><code>File ${escapeHTML(receipt.file)}</code><p>Nothing was overwritten. “Carry on” sends the original.</p></div></article>`,
           )
           .join("")
-      : '<p class="empty">No received objects are quarantined in this transfer.</p>';
+      : '<p class="empty">Nothing was set aside this time.</p>';
   }
 }
 
@@ -261,10 +273,10 @@ async function refresh() {
         ? list.runs
             .map(
               (run) =>
-                `<option value="${run.id}">${escapeHTML(run.specification.title)} · ${escapeHTML(labels[run.state])}</option>`,
+                `<option value="${run.id}">${escapeHTML(run.specification.title)} (${escapeHTML(labels[run.state])})</option>`,
             )
             .join("")
-        : '<option value="">No transfers yet</option>';
+        : '<option value="">None yet</option>';
     }
     if (!state.selected && list.runs.length) state.selected = list.runs[0].id;
     $("#history").value = state.selected || "";
@@ -377,9 +389,9 @@ function loadReview() {
   form.elements.classification.value = run.classification;
   form.elements.note.value = run.note;
   $("#review-context").textContent =
-    `${run.specification.title} · ${scenarioLabels[run.specification.scenario]}`;
+    `${run.specification.title}: ${scenarioLabels[run.specification.scenario]}`;
   $("#review-revision").textContent =
-    `Saved revision ${run.revision}. Updates use a revision check; a concurrent change will preserve your input and reject this save.`;
+    `Version ${run.revision}. If someone else saves first, you’ll be told, and your words stay here.`;
   $("#review-error").textContent = "";
   form.dataset.run = run.id;
 }
@@ -438,7 +450,7 @@ $("#phantom").addEventListener("click", async (event) => {
     );
     if (slice === state.slice)
       $("#pixel-readout").textContent =
-        `Row ${row} · column ${column} · stored ${result.stored_value} · bytes ${result.little_endian_bytes} (LE)`;
+        `The number here is ${result.stored_value} (row ${row}, column ${column}).`;
   } catch (error) {
     notice(error.message);
   }

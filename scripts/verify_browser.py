@@ -38,7 +38,7 @@ def mobile_geometry(page, tab):
         })"""
     )
     assert geometry["scroll"] <= geometry["client"] + 1, geometry
-    assert "Public Sans" in geometry["font"] and geometry["fonts"] == "loaded"
+    assert "Text" in geometry["font"] and geometry["fonts"] == "loaded"
     assert all(
         child["left"] >= -1 and child["right"] <= geometry["client"] + 1
         for child in geometry["children"]
@@ -110,7 +110,7 @@ def main():
             )
             try:
                 page.goto(base, wait_until="networkidle")
-                expect(page.locator("#run-state")).to_have_text("Completed")
+                expect(page.locator("#run-state")).to_have_text("All here")
                 expect(page.locator("#resume")).to_be_hidden()
                 expect(page.locator("#cancel")).to_be_hidden()
                 page.locator('.instance-row[data-slice="4"]').click()
@@ -124,49 +124,49 @@ def main():
                 )
                 page.locator(".attempt details").first.locator("summary").click()
                 page.screenshot(path=str(output / "lost-response.png"), full_page=True)
-                page.get_by_role("button", name="New transfer", exact=True).click()
-                page.get_by_label("Transfer title", exact=True).fill(
+                page.get_by_role("button", name="Send the pictures", exact=True).click()
+                page.get_by_label("Call it", exact=True).fill(
                     "Hosted browser / native lost response"
                 )
                 page.get_by_role(
-                    "combobox", name="Authored scenario", exact=True
+                    "combobox", name="What goes wrong", exact=True
                 ).select_option(
                     "lost-response"
                 )
                 page.get_by_role(
-                    "combobox", name="Target spatial instance", exact=True
+                    "combobox", name="Which picture", exact=True
                 ).select_option(
                     "4"
                 )
                 page.get_by_role(
-                    "button", name="Start native transfer", exact=True
+                    "button", name="Send them", exact=True
                 ).click()
                 expect(page.locator("#run-title")).to_have_text(
                     "Hosted browser / native lost response"
                 )
                 expect(page.locator("#run-state")).to_have_text(
-                    "Completed", timeout=60000
+                    "All here", timeout=60000
                 )
                 expect(page.locator("#run-summary")).to_contain_text(
-                    "13 physical receipts"
+                    "13 files arrived"
                 )
                 selected = page.locator("#history").input_value()
-                page.get_by_role("button", name="Incident note", exact=True).click()
+                page.get_by_role("button", name="Write a note", exact=True).click()
                 page.get_by_role(
-                    "combobox", name="Classification", exact=True
+                    "combobox", name="Where it stands", exact=True
                 ).select_option(
                     "explained"
                 )
-                page.get_by_label("Finding and next action", exact=True).fill(
+                page.get_by_label("What happened, and what’s next", exact=True).fill(
                     "Authored response suppression caused a retry. One valid duplicate and one accepted UID remain."
                 )
-                page.get_by_role("button", name="Save review", exact=True).click()
+                page.get_by_role("button", name="Save", exact=True).click()
                 expect(page.locator("#review-dialog")).not_to_be_visible()
-                page.get_by_role("tab", name="Reconciliation", exact=True).click()
+                page.get_by_role("tab", name="Final count", exact=True).click()
                 expect(page.locator("#detail-content tbody tr")).to_have_count(12)
                 page.screenshot(path=str(output / "reconciliation.png"), full_page=True)
                 with page.expect_download() as info:
-                    page.get_by_role("link", name="Export receipt", exact=True).click()
+                    page.get_by_role("link", name="Download", exact=True).click()
                 destination = output / "browser-study.json"
                 info.value.save_as(destination)
                 exported = json.loads(destination.read_bytes())
@@ -179,32 +179,30 @@ def main():
                         workspace / "relay.sqlite",
                     ),
                 )
-                page.get_by_role("button", name="Source & scope", exact=True).click()
+                page.get_by_role("button", name="About the pictures", exact=True).click()
                 expect(
                     page.get_by_role(
-                        "dialog", name="Source & interpretation", exact=True
+                        "dialog", name="About the pictures", exact=True
                     )
                 ).to_be_visible()
                 page.screenshot(path=str(output / "source.png"))
-                page.get_by_role(
-                    "button", name="Close source details", exact=True
-                ).click()
+                page.locator("#source-dialog .close").click()
                 page.locator("#history").select_option(
-                    label="Same UID / pixel conflict · Review required"
+                    label="A changed picture, same ID (Needs a person)"
                 )
-                expect(page.locator("#run-state")).to_have_text("Review required")
-                page.get_by_role("button", name="Resume transfer", exact=True).click()
+                expect(page.locator("#run-state")).to_have_text("Needs a person")
+                page.get_by_role("button", name="Carry on", exact=True).click()
                 expect(page.locator("#run-state")).to_have_text(
-                    "Completed", timeout=60000
+                    "All here", timeout=60000
                 )
                 expect(page.locator("#run-summary")).to_contain_text(
-                    "13 physical receipts"
+                    "13 files arrived"
                 )
                 page.locator('.instance-row[data-slice="4"]').click()
-                page.get_by_role("tab", name="Associations", exact=True).click()
+                page.get_by_role("tab", name="Each try", exact=True).click()
                 expect(page.locator(".attempt")).to_have_count(2)
                 expect(page.locator(".attempt-summary").first).to_contain_text(
-                    "conflicting-pixels"
+                    "the picture was changed"
                 )
                 assert (
                     page.locator(".attempt .trace").first.locator(".trace-item").count()
@@ -214,14 +212,21 @@ def main():
                 page.set_viewport_size({"width": 390, "height": 844})
                 page.evaluate("window.scrollTo(0,0)")
                 expect(page.locator("#phantom")).to_be_visible()
-                geometry = mobile_geometry(page, "Associations")
+                geometry = mobile_geometry(page, "Each try")
                 page.screenshot(path=str(output / "mobile.png"), full_page=True)
-                mobile_tabs = {"Associations": geometry}
-                for tab in ("Reconciliation", "Quarantine"):
+                mobile_tabs = {"Each try": geometry}
+                for tab in ("Final count", "Set aside"):
                     mobile_tabs[tab] = mobile_geometry(page, tab)
                     page.screenshot(
-                        path=str(output / f"mobile-{tab.lower()}.png"), full_page=True
+                        path=str(output / f"mobile-{tab.lower().replace(" ", "-")}.png"), full_page=True
                     )
+                page.set_viewport_size({"width": 1440, "height": 1000})
+                page.get_by_role("link", name="Try to lose one", exact=True).click()
+                page.get_by_role("button", name="Send it again", exact=True).click()
+                page.get_by_role("button", name="Compare them", exact=True).click()
+                page.get_by_role("button", name="Check all 12 IDs", exact=True).click()
+                expect(page.locator("#sum")).to_contain_text("No other rules do better")
+                page.screenshot(path=str(output / "light-box.png"), full_page=True)
                 assert not errors and not failed, (errors, failed)
                 assert all(row["status"] < 400 for row in network), network
                 save(

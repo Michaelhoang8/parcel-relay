@@ -1,4 +1,4 @@
-name: Native transfer and independent verification
+name: Checks
 on: [push, pull_request]
 permissions:
   contents: read
@@ -28,6 +28,11 @@ jobs:
       - run: python -m unittest discover -s tests -v
         working-directory: legacy
       - run: node --check web/app.js
+      - name: The page plays the recordings back exactly
+        run: node --test films/story.test.js
+      - name: Send all 96 mixes again and compare
+        if: runner.os == 'Linux'
+        run: python -m films.record --check
       - run: node --check legacy/app.js
       - run: python scripts/verify_qualification.py --folder evidence/qualification --report .runtime/retained-oracle.json
       - run: python scripts/verify_browser_exports.py --report .runtime/retained-browser-oracle.json

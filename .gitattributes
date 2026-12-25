@@ -5,7 +5,9 @@
 *.ttf binary
 *.mp4 binary
 *.webm binary
-web/fonts/*OFL.txt -text -whitespace
 sources/notices/** -text -whitespace
 sources/*.json -text -whitespace
 evidence/** -text -whitespace
+*.webp binary
+*.woff2 binary
+*OFL.txt -text -whitespace

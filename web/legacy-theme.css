@@ -1,0 +1,168 @@
+@font-face {
+  font-family: "Show";
+  src: url("/fonts/Grandstander.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Text";
+  src: url("/fonts/Figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  color: #0f2c47;
+  background: #ffffff;
+  font-family: Text, sans-serif;
+}
+body,
+main {
+  background: #ffffff;
+  color: #0f2c47;
+}
+header,
+.delivery,
+.stage,
+.store,
+dialog,
+.event,
+.shipment,
+article,
+section,
+input,
+select,
+textarea {
+  background-color: #ffffff;
+  color: #0f2c47;
+  border-color: #5f89a8;
+}
+button {
+  background: #dcecf7;
+  color: #0f2c47;
+  border-color: #5f89a8;
+  font-family: inherit;
+}
+button.primary {
+  background: #0f2c47;
+  color: #ffffff;
+}
+code,
+pre,
+.eyebrow {
+  font-family: ui-monospace, Consolas, monospace;
+}
+table,
+th,
+td {
+  border-color: #5f89a8;
+  background-color: transparent;
+  color: #0f2c47;
+}
+.legacy-banner {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding: 0.85rem 4%;
+  border-bottom: 1px solid #5f89a8;
+  color: #36536c;
+  font-size: 0.975rem;
+}
+.legacy-banner a {
+  color: #0f2c47;
+}
+.muted,
+.eyebrow,
+.stage span,
+#message {
+  color: #36536c;
+}
+dialog::backdrop {
+  background: #ffffffc9;
+}
+.transfer-track,
+.parcel,
+.total {
+  background: #ffffff;
+  border-color: #5f89a8;
+  box-shadow: none;
+}
+.stage {
+  background: transparent;
+}
+.stage i {
+  background: #ffffff;
+  border-color: #5f89a8;
+}
+.stage.complete i,
+.track-line span {
+  background: #0f2c47;
+  border-color: #0f2c47;
+  box-shadow: none;
+}
+.stage.complete i::after {
+  border-color: #ffffff;
+}
+.track-line {
+  background: #5f89a8;
+}
+.stage strong,
+.stage.complete strong,
+.total b {
+  color: #0f2c47;
+}
+.parcel[aria-pressed="true"],
+button:hover {
+  background: #dcecf7;
+  border-color: #0f2c47;
+  box-shadow: none;
+}
+.parcel::after {
+  background: #5f89a8;
+}
+.parcel-number,
+.number,
+.total b,
+.total span,
+.heading > span:last-child,
+textarea,
+code {
+  font-family: ui-monospace, Consolas, monospace;
+}
+.parcel-number,
+.number {
+  color: #0f2c47;
+}
+.total span,
+.parcel small,
+.caption,
+.empty,
+.receipt,
+.heading > span:last-child,
+.stage span {
+  color: #36536c;
+  font-size: 0.975rem;
+}
+input,
+select,
+textarea,
+.stage strong,
+button {
+  font-size: 1.05rem;
+}
+.stations article + article,
+.receipt,
+th,
+td {
+  border-color: #5f89a8;
+}
+tbody tr:hover {
+  background: #dcecf7;
+}
+.error {
+  color: #b3261a !important;
+}
+
+body, main { background: #93c3e6; }
+h1, h2, h3 { font-family: Show, sans-serif; font-weight: 800; }
+button.primary, button.primary:hover { background: #0f2c47; color: #fff; }

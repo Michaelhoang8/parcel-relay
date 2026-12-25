@@ -7,8 +7,8 @@
 | pydicom 3.0.1 | [pydicom](https://github.com/pydicom/pydicom), MIT | Maintained DICOM application parser; independent verifier does not import it. |
 | NumPy 2.3.5 | [NumPy](https://github.com/numpy/numpy), BSD-3-Clause | Bounded image pixel/window operations. |
 | Pillow 12.0.0 | [Pillow](https://github.com/python-pillow/Pillow), MIT-CMU licence | Derived PNG encoding and resize. |
-| Public Sans | [Google Fonts pinned source](https://github.com/google/fonts/tree/5026800714d07231937d92eb4cceabf06e05d74e/ofl/publicsans), [OFL](./web/fonts/PublicSans-OFL.txt) | Locally bundled variable font. |
-| DM Mono | [Google Fonts pinned source](https://github.com/google/fonts/tree/5026800714d07231937d92eb4cceabf06e05d74e/ofl/dmmono), [OFL](./web/fonts/DMMono-OFL.txt) | Locally bundled regular font. |
+| Grandstander, Figtree | [Fontsource](https://fontsource.org), OFL ([one](../films/page/Grandstander-OFL.txt), [two](../films/page/Figtree-OFL.txt)) | Bundled variable fonts. |
+| pynetdicom 3.0.4 | [Source](https://github.com/pydicom/pynetdicom), MIT | Makes the recordings on the light box page. |
 
 Exact font file hashes and original URLs are in [the font manifest](./web/fonts/manifest.json). Dataset archives and tool/font notices preserve their original bytes. Application code is under [MIT](./LICENSE).
 
